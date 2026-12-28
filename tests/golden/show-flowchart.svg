@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 240.5 817.4" width="240.5" height="817.4" role="img" aria-label="Flowchart" style="max-width: 100%; height: auto">
+<path d="M4 4L244.5 4L244.5 821.4L4 821.4Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M16 552.4L216 552.4L216 726.4L16 726.4Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="1" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M12 548.4L212 548.4L212 722.4L12 722.4Z" fill="#fdf4ff" stroke="#e879f9" stroke-width="1" style="--mermaid:themed;fill:var(--mermaid-group,#fdf4ff);stroke:var(--mermaid-border,#e879f9)"/>
+<text x="112" y="562.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Warehouse</text>
+<path d="M51.386 16L180.614 16C191.936 16 201.114 25.178 201.114 36.5C201.114 47.822 191.936 57 180.614 57L51.386 57C40.064 57 30.886 47.822 30.886 36.5C30.886 25.178 40.064 16 51.386 16Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M116.5 97L200 180.5L116.5 264L33 180.5Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M40 461.4L192 461.4L192 502.4L40 502.4Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M88.5 365L240.5 365L240.5 421.4L88.5 421.4Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M40 596.4L192 596.4L192 637.4L40 637.4Z" fill="#eee5f0" stroke="#eee5f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-group,#eee5f0);stroke:var(--mermaid-group,#eee5f0)"/>
+<path d="M40 661.4L192 661.4L192 702.4L40 702.4Z" fill="#eee5f0" stroke="#eee5f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-group,#eee5f0);stroke:var(--mermaid-group,#eee5f0)"/>
+<path d="M51.386 776.4L180.614 776.4C191.936 776.4 201.114 785.578 201.114 796.9C201.114 808.222 191.936 817.4 180.614 817.4L51.386 817.4C40.064 817.4 30.886 808.222 30.886 796.9C30.886 785.578 40.064 776.4 51.386 776.4Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M112 53L112 85" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M118.391 78.5L112 89L105.609 78.5Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M87.5 235.5L87.5 260L87.5 272.929C87.5 277.643 85.143 280 80.429 280L70.571 280C65.857 280 63.5 282.357 63.5 287.071L63.5 389.2L63.5 430.329C63.5 435.043 65.857 437.4 70.571 437.4L82.929 437.4C87.643 437.4 90 439.757 90 444.471L90 449.4" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M96.391 442.9L90 453.4L83.609 442.9Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M136.5 235.5L136.5 260L136.5 272.929C136.5 277.643 138.857 280 143.571 280L153.429 280C158.143 280 160.5 282.357 160.5 287.071L160.5 353" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M166.891 346.5L160.5 357L154.109 346.5Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M160.5 417.4L160.5 430.329C160.5 435.043 158.143 437.4 153.429 437.4L141.071 437.4C136.357 437.4 134 439.757 134 444.471L134 449.4" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M140.391 442.9L134 453.4L127.609 442.9Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M112 633.4L112 649.4" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M118.391 642.9L112 653.4L105.609 642.9Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M112 498.4L112 538.4L112 584.4" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M118.391 577.9L112 588.4L105.609 577.9Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M112 698.4L112 732.4L112 764.4" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M118.391 757.9L112 768.4L105.609 757.9Z" fill="#000000" style="--mermaid:themed;fill:var(--mermaid-line,#000000)"/>
+<path d="M49.5 300L76.656 300L76.656 321L49.5 321Z" fill="#e6e6e6" style="--mermaid:themed;fill:var(--mermaid-label,#e6e6e6)"/>
+<path d="M63.5 300L63.5 321" fill="none" stroke="#666666" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-label,#666666)"/>
+<text x="63.078" y="316" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">yes</text>
+<path d="M150 300L170.672 300L170.672 321L150 321Z" fill="#e6e6e6" style="--mermaid:themed;fill:var(--mermaid-label,#e6e6e6)"/>
+<path d="M160.5 300L160.5 321" fill="none" stroke="#666666" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-label,#666666)"/>
+<text x="160.336" y="316" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">no</text>
+<path d="M47.386 12L176.614 12C187.936 12 197.114 21.178 197.114 32.5C197.114 43.822 187.936 53 176.614 53L47.386 53C36.064 53 26.886 43.822 26.886 32.5C26.886 21.178 36.064 12 47.386 12Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff)"/>
+<path d="M47.386 12L176.614 12M176.614 12C187.936 12 197.114 21.178 197.114 32.5M197.114 32.5C197.114 43.822 187.936 53 176.614 53M176.614 53L47.386 53M47.386 53C36.064 53 26.886 43.822 26.886 32.5M26.886 32.5C26.886 21.178 36.064 12 47.386 12M47.386 12L176.614 12M176.614 12C187.936 12 197.114 21.178 197.114 32.5M197.114 32.5C197.114 43.822 187.936 53 176.614 53M176.614 53L47.386 53M47.386 53C36.064 53 26.886 43.822 26.886 32.5M26.886 32.5C26.886 21.178 36.064 12 47.386 12" fill="none" stroke="#28253d" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#28253d)"/>
+<text x="112" y="38" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Order received</text>
+<path d="M112.5 93L196 176.5L112.5 260L29 176.5Z" fill="#ffffff" stroke="#28253d" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-border,#28253d)"/>
+<text x="112.5" y="182" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">In stock?</text>
+<path d="M36 457.4L188 457.4L188 498.4L36 498.4Z" fill="#ffffff" stroke="#28253d" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-border,#28253d)"/>
+<text x="112" y="483.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Take payment</text>
+<path d="M84.5 361L236.5 361L236.5 417.4L84.5 417.4Z" fill="#ffffff" stroke="#28253d" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-border,#28253d)"/>
+<text x="160.5" y="387" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Order from</text>
+<text x="160.5" y="402.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">supplier</text>
+<path d="M36 592.4L188 592.4L188 633.4L36 633.4Z" fill="#ffffff" stroke="#28253d" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-border,#28253d)"/>
+<text x="112" y="618.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Pack the box</text>
+<path d="M36 657.4L188 657.4L188 698.4L36 698.4Z" fill="#ffffff" stroke="#28253d" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-border,#28253d)"/>
+<text x="112" y="683.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Hand to courier</text>
+<path d="M47.386 772.4L176.614 772.4C187.936 772.4 197.114 781.578 197.114 792.9C197.114 804.222 187.936 813.4 176.614 813.4L47.386 813.4C36.064 813.4 26.886 804.222 26.886 792.9C26.886 781.578 36.064 772.4 47.386 772.4Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff)"/>
+<path d="M47.386 772.4L176.614 772.4M176.614 772.4C187.936 772.4 197.114 781.578 197.114 792.9M197.114 792.9C197.114 804.222 187.936 813.4 176.614 813.4M176.614 813.4L47.386 813.4M47.386 813.4C36.064 813.4 26.886 804.222 26.886 792.9M26.886 792.9C26.886 781.578 36.064 772.4 47.386 772.4M47.386 772.4L176.614 772.4M176.614 772.4C187.936 772.4 197.114 781.578 197.114 792.9M197.114 792.9C197.114 804.222 187.936 813.4 176.614 813.4M176.614 813.4L47.386 813.4M47.386 813.4C36.064 813.4 26.886 804.222 26.886 792.9M26.886 792.9C26.886 781.578 36.064 772.4 47.386 772.4" fill="none" stroke="#28253d" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#28253d)"/>
+<text x="112" y="798.4" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Delivered</text>
+</svg>

@@ -35,7 +35,7 @@ document.fonts.load('16px Inter').then(() => {
   }));
   for (const svg of document.querySelectorAll('svg')) {
     const box = svg.getBoundingClientRect();
-    const all = [...svg.querySelectorAll('text')].map((t) => {
+    const all = [...svg.querySelectorAll('text')].filter((t) => t.textContent).map((t) => {
       const c = corners(t), x = c.map((p) => p[0]), y = c.map((p) => p[1]);
       return { t, c, l: Math.min(...x), r: Math.max(...x), u: Math.min(...y), d: Math.max(...y) };
     });

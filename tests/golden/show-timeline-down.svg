@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -51.46 571 498.46" width="571" height="498.46" role="img" aria-label="Timeline: A year of tomatoes" style="max-width: 100%; height: auto">
+<path d="M-17 -51.46L554 -51.46L554 447L-17 447Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M174 6L174 430.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M169 423.25L174 430.25L179 423.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M4 0L534 0C536.209 0 538 1.791 538 4L538 30.25C538 32.459 536.209 34.25 534 34.25L4 34.25C1.791 34.25 0 32.459 0 30.25L0 4C0 1.791 1.791 0 4 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="269" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Spring</text>
+<path d="M0 31.25L538 31.25L538 34.25L0 34.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M150 65.375L174 65.375" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 48.25L146 48.25C148.209 48.25 150 50.041 150 52.25L150 78.5C150 80.709 148.209 82.5 146 82.5L4 82.5C1.791 82.5 0 80.709 0 78.5L0 52.25C0 50.041 1.791 48.25 4 48.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="75" y="70.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">March</text>
+<path d="M179 65.375C179 68.136 176.761 70.375 174 70.375C171.239 70.375 169 68.136 169 65.375C169 62.614 171.239 60.375 174 60.375C176.761 60.375 179 62.614 179 65.375Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 48.25L538 48.25L538 82.5L198 82.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 48.25L202 48.25L202 82.5L198 82.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="70.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Sow the seeds indoors</text>
+<path d="M150 113.625L174 113.625" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 96.5L146 96.5C148.209 96.5 150 98.291 150 100.5L150 126.75C150 128.959 148.209 130.75 146 130.75L4 130.75C1.791 130.75 0 128.959 0 126.75L0 100.5C0 98.291 1.791 96.5 4 96.5Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="75" y="118.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">April</text>
+<path d="M179 113.625C179 116.386 176.761 118.625 174 118.625C171.239 118.625 169 116.386 169 113.625C169 110.864 171.239 108.625 174 108.625C176.761 108.625 179 110.864 179 113.625Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 96.5L538 96.5L538 130.75L198 130.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 96.5L202 96.5L202 130.75L198 130.75Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="118.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Move the plants into larger pots</text>
+<path d="M150 161.875L174 161.875" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 144.75L146 144.75C148.209 144.75 150 146.541 150 148.75L150 175C150 177.209 148.209 179 146 179L4 179C1.791 179 0 177.209 0 175L0 148.75C0 146.541 1.791 144.75 4 144.75Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="75" y="166.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">May</text>
+<path d="M179 161.875C179 164.636 176.761 166.875 174 166.875C171.239 166.875 169 164.636 169 161.875C169 159.114 171.239 156.875 174 156.875C176.761 156.875 179 159.114 179 161.875Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 144.75L538 144.75L538 179L198 179Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 144.75L202 144.75L202 179L198 179Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="166.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Plant them outside</text>
+<path d="M198 187L538 187L538 221.25L198 221.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 187L202 187L202 221.25L198 221.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="208.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Tie them to canes</text>
+<path d="M4 235.25L534 235.25C536.209 235.25 538 237.041 538 239.25L538 265.5C538 267.709 536.209 269.5 534 269.5L4 269.5C1.791 269.5 0 267.709 0 265.5L0 239.25C0 237.041 1.791 235.25 4 235.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="269" y="257.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Summer</text>
+<path d="M0 266.5L538 266.5L538 269.5L0 269.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M150 300.625L174 300.625" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M4 283.5L146 283.5C148.209 283.5 150 285.291 150 287.5L150 313.75C150 315.959 148.209 317.75 146 317.75L4 317.75C1.791 317.75 0 315.959 0 313.75L0 287.5C0 285.291 1.791 283.5 4 283.5Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="75" y="305.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">June</text>
+<path d="M179 300.625C179 303.386 176.761 305.625 174 305.625C171.239 305.625 169 303.386 169 300.625C169 297.864 171.239 295.625 174 295.625C176.761 295.625 179 297.864 179 300.625Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 283.5L538 283.5L538 317.75L198 317.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 283.5L202 283.5L202 317.75L198 317.75Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="305.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Water and feed</text>
+<path d="M198 325.75L538 325.75L538 360L198 360Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 325.75L202 325.75L202 360L198 360Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="347.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Remove side shoots</text>
+<path d="M150 391.125L174 391.125" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M4 374L146 374C148.209 374 150 375.791 150 378L150 404.25C150 406.459 148.209 408.25 146 408.25L4 408.25C1.791 408.25 0 406.459 0 404.25L0 378C0 375.791 1.791 374 4 374Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="75" y="395.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">August</text>
+<path d="M179 391.125C179 393.886 176.761 396.125 174 396.125C171.239 396.125 169 393.886 169 391.125C169 388.364 171.239 386.125 174 386.125C176.761 386.125 179 388.364 179 391.125Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 374L538 374L538 408.25L198 408.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 374L202 374L202 408.25L198 408.25Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="395.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">First harvest</text>
+<text x="268.5" y="-18" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">A year of tomatoes</text>
+</svg>

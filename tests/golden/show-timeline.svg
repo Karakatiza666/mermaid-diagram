@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -51.46 1087.75 234.96" width="1087.75" height="234.96" role="img" aria-label="Timeline: People and machines in space" style="max-width: 100%; height: auto">
+<path d="M-17 -51.46L1070.75 -51.46L1070.75 183.5L-17 183.5Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 98.5L1054 98.5" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M1047 93.5L1054 98.5L1047 103.5" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M4 0L508 0C510.209 0 512 1.791 512 4L512 30.25C512 32.459 510.209 34.25 508 34.25L4 34.25C1.791 34.25 0 32.459 0 30.25L0 4C0 1.791 1.791 0 4 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="256" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">First flights</text>
+<path d="M0 31.25L512 31.25L512 34.25L0 34.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M80 98.5L80 150.75" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 80.5L80 98.5" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 46.25L156 46.25C158.209 46.25 160 48.041 160 50.25L160 76.5C160 78.709 158.209 80.5 156 80.5L4 80.5C1.791 80.5 0 78.709 0 76.5L0 50.25C0 48.041 1.791 46.25 4 46.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="80" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1957</text>
+<path d="M85 98.5C85 101.261 82.761 103.5 80 103.5C77.239 103.5 75 101.261 75 98.5C75 95.739 77.239 93.5 80 93.5C82.761 93.5 85 95.739 85 98.5Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M0 116.5L160 116.5L160 150.75L0 150.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M0 116.5L4 116.5L4 150.75L0 150.75Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="13" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Sputnik 1</text>
+<path d="M256 98.5L256 167" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M256 80.5L256 98.5" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M180 46.25L332 46.25C334.209 46.25 336 48.041 336 50.25L336 76.5C336 78.709 334.209 80.5 332 80.5L180 80.5C177.791 80.5 176 78.709 176 76.5L176 50.25C176 48.041 177.791 46.25 180 46.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="256" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1961</text>
+<path d="M261 98.5C261 101.261 258.761 103.5 256 103.5C253.239 103.5 251 101.261 251 98.5C251 95.739 253.239 93.5 256 93.5C258.761 93.5 261 95.739 261 98.5Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M176 116.5L336 116.5L336 167L176 167Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M176 116.5L180 116.5L180 167L176 167Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="189" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Yuri Gagarin orbits the</text>
+<text x="189" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Earth</text>
+<path d="M432 98.5L432 167" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M432 80.5L432 98.5" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M356 46.25L508 46.25C510.209 46.25 512 48.041 512 50.25L512 76.5C512 78.709 510.209 80.5 508 80.5L356 80.5C353.791 80.5 352 78.709 352 76.5L352 50.25C352 48.041 353.791 46.25 356 46.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="432" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1969</text>
+<path d="M437 98.5C437 101.261 434.761 103.5 432 103.5C429.239 103.5 427 101.261 427 98.5C427 95.739 429.239 93.5 432 93.5C434.761 93.5 437 95.739 437 98.5Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M352 116.5L512 116.5L512 167L352 167Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M352 116.5L356 116.5L356 167L352 167Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="365" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Apollo 11 lands on the</text>
+<text x="365" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Moon</text>
+<path d="M532 0L1036 0C1038.209 0 1040 1.791 1040 4L1040 30.25C1040 32.459 1038.209 34.25 1036 34.25L532 34.25C529.791 34.25 528 32.459 528 30.25L528 4C528 1.791 529.791 0 532 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="784" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Since then</text>
+<path d="M528 31.25L1040 31.25L1040 34.25L528 34.25Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M608 98.5L608 167" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M608 80.5L608 98.5" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M532 46.25L684 46.25C686.209 46.25 688 48.041 688 50.25L688 76.5C688 78.709 686.209 80.5 684 80.5L532 80.5C529.791 80.5 528 78.709 528 76.5L528 50.25C528 48.041 529.791 46.25 532 46.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="608" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1971</text>
+<path d="M613 98.5C613 101.261 610.761 103.5 608 103.5C605.239 103.5 603 101.261 603 98.5C603 95.739 605.239 93.5 608 93.5C610.761 93.5 613 95.739 613 98.5Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M528 116.5L688 116.5L688 167L528 167Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M528 116.5L532 116.5L532 167L528 167Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="541" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Salyut 1, the first</text>
+<text x="541" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">space station</text>
+<path d="M784 98.5L784 150.75" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M784 80.5L784 98.5" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M708 46.25L860 46.25C862.209 46.25 864 48.041 864 50.25L864 76.5C864 78.709 862.209 80.5 860 80.5L708 80.5C705.791 80.5 704 78.709 704 76.5L704 50.25C704 48.041 705.791 46.25 708 46.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="784" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1990</text>
+<path d="M789 98.5C789 101.261 786.761 103.5 784 103.5C781.239 103.5 779 101.261 779 98.5C779 95.739 781.239 93.5 784 93.5C786.761 93.5 789 95.739 789 98.5Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M704 116.5L864 116.5L864 150.75L704 150.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M704 116.5L708 116.5L708 150.75L704 150.75Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="717" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Hubble telescope</text>
+<path d="M960 98.5L960 167" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M960 80.5L960 98.5" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M884 46.25L1036 46.25C1038.209 46.25 1040 48.041 1040 50.25L1040 76.5C1040 78.709 1038.209 80.5 1036 80.5L884 80.5C881.791 80.5 880 78.709 880 76.5L880 50.25C880 48.041 881.791 46.25 884 46.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="960" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1998</text>
+<path d="M965 98.5C965 101.261 962.761 103.5 960 103.5C957.239 103.5 955 101.261 955 98.5C955 95.739 957.239 93.5 960 93.5C962.761 93.5 965 95.739 965 98.5Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M880 116.5L1040 116.5L1040 167L880 167Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M880 116.5L884 116.5L884 167L880 167Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="893" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">International Space</text>
+<text x="893" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Station</text>
+<text x="526.875" y="-18" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">People and machines in space</text>
+</svg>

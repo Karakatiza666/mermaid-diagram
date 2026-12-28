@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 336.922 631.5" width="336.922" height="631.5" role="img" aria-label="Class diagram" style="max-width: 100%; height: auto">
+<path d="M4 4L340.922 4L340.922 635.5L4 635.5Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M97.02 297L248.984 297L248.984 447L97.02 447Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M16 487L149.543 487L149.543 610L16 610Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M189.543 487L336.922 487L336.922 631.5L189.543 631.5Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M106.4 16L239.604 16L239.604 148L106.4 148Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M147.008 460.25L147.008 461.625L147.002 461.792L146.986 461.947L146.959 462.092L146.922 462.227L146.874 462.35L146.814 462.463L146.745 462.565L146.664 462.656L146.573 462.737L146.471 462.807L146.358 462.866L146.234 462.914L146.23 462.915M143.239 463L140.239 463M137.239 463L134.239 463M131.239 463L128.239 463M125.239 463L122.239 463M119.239 463L116.239 463M113.239 463L110.239 463M107.239 463L104.239 463M101.239 463L98.239 463M95.239 463L92.239 463M89.239 463L86.239 463M83.263 463.298L82.749 463.442L82.114 463.691L81.534 463.994L81.009 464.353L80.639 464.68M79.141 467.235L79.02 467.668L78.882 468.414L78.799 469.215L78.771 470.071L78.771 470.201M78.771 473.201L78.771 476.201M78.771 479.201L78.771 482.201" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M147.008 452.25L141.008 460.25L153.008 460.25Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M190.996 460.25L190.996 461.625L191.001 461.792L191.018 461.947L191.044 462.092L191.082 462.227L191.13 462.35L191.189 462.463L191.259 462.565L191.34 462.656L191.431 462.737L191.533 462.807L191.646 462.866L191.77 462.914L191.773 462.915M194.765 463L197.765 463M200.765 463L203.765 463M206.765 463L209.765 463M212.765 463L215.765 463M218.765 463L221.765 463M224.765 463L227.765 463M230.765 463L233.765 463M236.765 463L239.765 463M242.765 463L245.765 463M248.765 463L251.765 463M254.741 463.298L255.255 463.442L255.89 463.691L256.47 463.994L256.995 464.353L257.365 464.68M258.863 467.235L258.984 467.668L259.122 468.414L259.205 469.215L259.232 470.071L259.232 470.201M259.232 473.201L259.232 476.201M259.232 479.201L259.232 482.201" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M190.996 452.25L184.996 460.25L196.996 460.25Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M169.002 161.25L169.002 293" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M169.002 164.25L163.002 155.25L169.002 147.25L175.002 155.25Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M151.502 214L185.533 214C187.19 214 188.533 215.343 188.533 217L188.533 232C188.533 233.657 187.19 235 185.533 235L151.502 235C149.845 235 148.502 233.657 148.502 232L148.502 217C148.502 215.343 149.845 214 151.502 214Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="168.518" y="230" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">holds</text>
+<text x="155.76" y="165" font-family="Inter, sans-serif" font-size="11" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1</text>
+<text x="176.76" y="286" font-family="Inter, sans-serif" font-size="11" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">*</text>
+<path d="M93.02 293L244.984 293L244.984 443L93.02 443Z" fill="#fdf4ff" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff);stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M93.02 293L244.984 293L244.984 352L93.02 352Z" fill="#fdf4ff" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff)"/>
+<text x="169.002" y="319" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">«interface»</text>
+<text x="169.002" y="336" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Shape</text>
+<path d="M93.02 352L244.984 352" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M93.02 376L244.984 376" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<text x="105.02" y="408" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+area() : float</text>
+<text x="105.02" y="428" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+draw()</text>
+<path d="M93.02 293L244.984 293L244.984 443L93.02 443Z" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M12 483L145.543 483L145.543 606L12 606Z" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa);stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M12 483L145.543 483L145.543 524L12 524Z" fill="#f0fdfa" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa)"/>
+<text x="78.771" y="509" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Circle</text>
+<path d="M12 524L145.543 524" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="24" y="550" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+float radius</text>
+<path d="M12 565L145.543 565" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="24" y="591" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+area() : float</text>
+<path d="M12 483L145.543 483L145.543 606L12 606Z" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M185.543 483L332.922 483L332.922 627.5L185.543 627.5Z" fill="#fff7ed" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed);stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M185.543 483L332.922 483L332.922 525L185.543 525Z" fill="#fff7ed" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed)"/>
+<text x="259.232" y="509" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Rectangle</text>
+<path d="M185.543 525L332.922 525" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<text x="197.543" y="551" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+float width</text>
+<text x="197.543" y="571" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+float height</text>
+<path d="M185.543 586L332.922 586" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<text x="197.543" y="612" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+area() : float</text>
+<path d="M185.543 483L332.922 483L332.922 627.5L185.543 627.5Z" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M102.4 12L235.604 12L235.604 144L102.4 144Z" fill="#ecfeff" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ecfeff);stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M102.4 12L235.604 12L235.604 53L102.4 53Z" fill="#ecfeff" style="--mermaid:themed;fill:var(--mermaid-node,#ecfeff)"/>
+<text x="169.002" y="38" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Canvas</text>
+<path d="M102.4 53L235.604 53" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M102.4 77L235.604 77" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<text x="114.4" y="109" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+add(shape)</text>
+<text x="114.4" y="129" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+render()</text>
+<path d="M102.4 12L235.604 12L235.604 144L102.4 144Z" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+</svg>

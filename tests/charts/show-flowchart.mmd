@@ -1,0 +1,10 @@
+flowchart TD
+    Order([Order received]) --> Stock{In stock?}
+    Stock -->|yes| Pay[Take payment]
+    Stock -->|no| Wait[Order from supplier]
+    Wait --> Pay
+    subgraph warehouse [Warehouse]
+        Pack[Pack the box] --> Ship[Hand to courier]
+    end
+    Pay --> Pack
+    Ship --> Done([Delivered])

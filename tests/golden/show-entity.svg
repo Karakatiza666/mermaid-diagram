@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10.25 4 464.133 647" width="464.133" height="647" role="img" aria-label="Entity relationship diagram" style="max-width: 100%; height: auto">
+<path d="M10.25 4L474.383 4L474.383 651L10.25 651Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M39.457 16L209.063 16L209.063 159L39.457 159Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M22.25 260L226.27 260L226.27 403L22.25 403Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M156.197 504L336.389 504L336.389 647L156.197 647Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M278.77 260L457.883 260L457.883 403L278.77 403Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M310.476 82L426.176 82L426.176 159L310.476 159Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M120.26 155L120.26 256" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M129.26 164L111.26 164" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M129.26 170L111.26 170" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M111.26 256L120.26 238L129.26 256M120.26 256L120.26 234" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M126.26 228C126.26 231.314 123.573 234 120.26 234C116.946 234 114.26 231.314 114.26 228C114.26 224.686 116.946 222 120.26 222C123.573 222 126.26 224.686 126.26 228Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M120.26 399L120.26 448.929C120.26 453.643 122.617 456 127.331 456L206.44 456C211.154 456 213.511 458.357 213.511 463.071L213.511 500" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M129.26 408L111.26 408" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M129.26 414L111.26 414" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M204.511 500L213.511 482L222.511 500M213.511 500L213.511 476" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M204.511 476L222.511 476" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M364.326 399L364.326 448.929C364.326 453.643 361.969 456 357.255 456L278.146 456C273.432 456 271.075 458.357 271.075 463.071L271.075 500" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M373.326 408L355.326 408" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M373.326 414L355.326 414" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M262.075 500L271.075 482L280.075 500M271.075 500L271.075 478" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M277.075 472C277.075 475.314 274.389 478 271.075 478C267.761 478 265.075 475.314 265.075 472C265.075 468.686 267.761 466 271.075 466C274.389 466 277.075 468.686 277.075 472Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M364.326 155L364.326 256" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M373.326 164L355.326 164" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M373.326 170L355.326 170" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M355.326 256L364.326 238L373.326 256M364.326 256L364.326 234" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M370.326 228C370.326 231.314 367.64 234 364.326 234C361.012 234 358.326 231.314 358.326 228C358.326 224.686 361.012 222 364.326 222C367.64 222 370.326 224.686 370.326 228Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M99.26 195L140.635 195C142.292 195 143.635 196.343 143.635 198L143.635 213C143.635 214.657 142.292 216 140.635 216L99.26 216C97.603 216 96.26 214.657 96.26 213L96.26 198C96.26 196.343 97.603 195 99.26 195Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="119.947" y="211" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">places</text>
+<path d="M92.76 439L146.994 439C148.651 439 149.994 440.343 149.994 442L149.994 457C149.994 458.657 148.651 460 146.994 460L92.76 460C91.103 460 89.76 458.657 89.76 457L89.76 442C89.76 440.343 91.103 439 92.76 439Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="119.877" y="455" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">contains</text>
+<path d="M330.326 439L397.764 439C399.421 439 400.764 440.343 400.764 442L400.764 457C400.764 458.657 399.421 460 397.764 460L330.326 460C328.669 460 327.326 458.657 327.326 457L327.326 442C327.326 440.343 328.669 439 330.326 439Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="364.045" y="455" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">appears in</text>
+<path d="M341.826 195L386.092 195C387.749 195 389.092 196.343 389.092 198L389.092 213C389.092 214.657 387.749 216 386.092 216L341.826 216C340.169 216 338.826 214.657 338.826 213L338.826 198C338.826 196.343 340.169 195 341.826 195Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="363.959" y="211" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">groups</text>
+<path d="M35.457 12L205.063 12L205.063 155L35.457 155Z" fill="#fdf4ff" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff);stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M35.457 12L205.063 12L205.063 47.75L35.457 47.75Z" fill="#fdf4ff" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff)"/>
+<text x="120.26" y="35.375" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">CUSTOMER</text>
+<path d="M35.457 47.75L205.063 47.75" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<text x="47.957" y="71.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="110.582" y="71.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">id</text>
+<text x="172.145" y="71.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">PK</text>
+<path d="M35.457 83.5L205.063 83.5" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<text x="47.957" y="106.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">string</text>
+<text x="110.582" y="106.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">name</text>
+<text x="172.145" y="106.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M35.457 119.25L205.063 119.25" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<text x="47.957" y="142.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">string</text>
+<text x="110.582" y="142.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">email</text>
+<text x="172.145" y="142.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">UK</text>
+<path d="M98.082 47.75L98.082 155" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M159.645 47.75L159.645 155" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M35.457 12L205.063 12L205.063 155L35.457 155Z" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M18.25 256L222.27 256L222.27 399L18.25 399Z" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa);stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M18.25 256L222.27 256L222.27 291.75L18.25 291.75Z" fill="#f0fdfa" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa)"/>
+<text x="120.26" y="279.375" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">ORDER</text>
+<path d="M18.25 291.75L222.27 291.75" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="30.75" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="84.797" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">id</text>
+<text x="190.828" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">PK</text>
+<path d="M18.25 327.5L222.27 327.5" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="30.75" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="84.797" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">customer_id</text>
+<text x="190.828" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">FK</text>
+<path d="M18.25 363.25L222.27 363.25" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="30.75" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">date</text>
+<text x="84.797" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">placed</text>
+<text x="190.828" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M72.297 291.75L72.297 399" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M178.328 291.75L178.328 399" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M18.25 256L222.27 256L222.27 399L18.25 399Z" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M152.197 500L332.389 500L332.389 643L152.197 643Z" fill="#fff7ed" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed);stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M152.197 500L332.389 500L332.389 535.75L152.197 535.75Z" fill="#fff7ed" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed)"/>
+<text x="242.293" y="523.375" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">LINE_ITEM</text>
+<path d="M152.197 535.75L332.389 535.75" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<text x="164.697" y="559.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="206.359" y="559.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">order_id</text>
+<text x="301.625" y="559.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">FK</text>
+<path d="M152.197 571.5L332.389 571.5" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<text x="164.697" y="594.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="206.359" y="594.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">product_id</text>
+<text x="301.625" y="594.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">FK</text>
+<path d="M152.197 607.25L332.389 607.25" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<text x="164.697" y="630.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="206.359" y="630.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">quantity</text>
+<text x="301.625" y="630.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M193.859 535.75L193.859 643" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M289.125 535.75L289.125 643" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M152.197 500L332.389 500L332.389 643L152.197 643Z" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M274.77 256L453.883 256L453.883 399L274.77 399Z" fill="#ecfeff" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ecfeff);stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M274.77 256L453.883 256L453.883 291.75L274.77 291.75Z" fill="#ecfeff" style="--mermaid:themed;fill:var(--mermaid-node,#ecfeff)"/>
+<text x="364.326" y="279.375" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">PRODUCT</text>
+<path d="M274.77 291.75L453.883 291.75" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<text x="287.27" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">int</text>
+<text x="363.91" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">id</text>
+<text x="422.441" y="315.125" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">PK</text>
+<path d="M274.77 327.5L453.883 327.5" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<text x="287.27" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">string</text>
+<text x="363.91" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">title</text>
+<text x="422.441" y="350.875" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M274.77 363.25L453.883 363.25" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<text x="287.27" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">decimal</text>
+<text x="363.91" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">price</text>
+<text x="422.441" y="386.625" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M351.41 291.75L351.41 399" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M409.941 291.75L409.941 399" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M274.77 256L453.883 256L453.883 399L274.77 399Z" fill="none" stroke="#22d3ee" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#22d3ee)"/>
+<path d="M306.476 78L422.176 78L422.176 155L306.476 155Z" fill="#f0fdf4" stroke="#4ade80" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdf4);stroke:var(--mermaid-border,#4ade80)"/>
+<path d="M306.476 78L422.176 78L422.176 155L306.476 155Z" fill="#f0fdf4" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdf4)"/>
+<text x="364.326" y="122" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">CATEGORY</text>
+<path d="M306.476 78L422.176 78L422.176 155L306.476 155Z" fill="none" stroke="#4ade80" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#4ade80)"/>
+</svg>

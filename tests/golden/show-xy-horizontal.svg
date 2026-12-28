@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-106.62 -51.96 649.964 255.21" width="649.964" height="255.21" role="img" aria-label="XY chart: Minutes to get to work" style="max-width: 100%; height: auto">
+<path d="M-106.62 -51.96L543.344 -51.96L543.344 203.25L-106.62 203.25Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 0L0 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="0" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0</text>
+<path d="M104 0L104 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="104" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">10</text>
+<path d="M208 0L208 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="208" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">20</text>
+<path d="M312 0L312 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="312" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">30</text>
+<path d="M416 0L416 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="416" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">40</text>
+<path d="M520 0L520 140" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="520" y="158" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">50</text>
+<text x="-8" y="18.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Walk</text>
+<text x="-8" y="46.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bicycle</text>
+<text x="-8" y="74.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Tram and train</text>
+<text x="-8" y="102.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bus</text>
+<text x="-8" y="130.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Car</text>
+<path d="M0 2.8L433.8 2.8C435.457 2.8 436.8 4.143 436.8 5.8L436.8 22.2C436.8 23.857 435.457 25.2 433.8 25.2L0 25.2ZM0 30.8L184.2 30.8C185.857 30.8 187.2 32.143 187.2 33.8L187.2 50.2C187.2 51.857 185.857 53.2 184.2 53.2L0 53.2ZM0 58.8L277.8 58.8C279.457 58.8 280.8 60.143 280.8 61.8L280.8 78.2C280.8 79.857 279.457 81.2 277.8 81.2L0 81.2ZM0 86.8L350.6 86.8C352.257 86.8 353.6 88.143 353.6 89.8L353.6 106.2C353.6 107.857 352.257 109.2 350.6 109.2L0 109.2ZM0 114.8L236.2 114.8C237.857 114.8 239.2 116.143 239.2 117.8L239.2 134.2C239.2 135.857 237.857 137.2 236.2 137.2L0 137.2Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M0 0L0 140" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="260" y="184" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Minutes</text>
+<text x="218.362" y="-18.5" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Minutes to get to work</text>
+</svg>

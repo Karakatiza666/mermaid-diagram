@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Review : submit
+    Review --> Draft : changes wanted
+    Review --> Approved : accept
+    Approved --> Published : publish
+    Published --> Archived : retire
+    Archived --> [*]

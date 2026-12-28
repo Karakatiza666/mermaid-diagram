@@ -1,0 +1,18 @@
+sequenceDiagram
+    autonumber
+    actor User
+    participant App
+    participant API
+    participant DB as Database
+    User->>App: Sign in
+    App->>API: POST /session
+    API->>DB: Find the account
+    DB-->>API: Account
+    alt password is right
+        API-->>App: 201 with a token
+        App-->>User: Show the start page
+    else password is wrong
+        API-->>App: 401
+        App-->>User: Ask again
+    end
+    Note over App,API: The token ends after one day

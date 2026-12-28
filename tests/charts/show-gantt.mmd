@@ -1,0 +1,17 @@
+gantt
+    title A new website in five weeks
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1week
+    weekday monday
+    excludes weekends
+    section Design
+    Interviews        :done, research, 2026-03-02, 4d
+    Page layouts      :done, layouts, after research, 5d
+    section Build
+    Pages             :active, pages, after layouts, 8d
+    Search            :search, after layouts, 5d
+    Accessibility     :crit, access, after search, 4d
+    section Launch
+    Test with readers :crit, trial, after pages, 4d
+    Go live           :milestone, after trial, 0d

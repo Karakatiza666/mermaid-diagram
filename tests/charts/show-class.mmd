@@ -1,0 +1,22 @@
+classDiagram
+    class Shape {
+        <<interface>>
+        +area() float
+        +draw()
+    }
+    class Circle {
+        +float radius
+        +area() float
+    }
+    class Rectangle {
+        +float width
+        +float height
+        +area() float
+    }
+    class Canvas {
+        +add(shape)
+        +render()
+    }
+    Shape <|.. Circle
+    Shape <|.. Rectangle
+    Canvas "1" o-- "*" Shape : holds
