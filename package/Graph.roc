@@ -44,7 +44,7 @@ Graph :: [].{
 			if (text == meta.bad) Ok(Source.at(written, meta.bad_line)) else Err(Unknown)
 		} else if text == no_diagram {
 			Ok({ line: 1, col: 1 })
-		} else if text == directive or text == no_kind or text.starts_with("Not supported: diagram type:") {
+		} else if text == Source.directive or text == no_kind or text.starts_with("Not supported: diagram type:") {
 			match Source.header(meta.source) {
 				Ok(n) => Ok(Source.at(written, n))
 				Err(_) => Err(Unknown)
@@ -100,9 +100,6 @@ read = |source| {
 no_diagram : Str
 no_diagram = "The block has no diagram."
 
-directive : Str
-directive = "A `%%{...}%%` directive is not supported: remove it."
-
 no_kind : Str
 no_kind = "The block does not start with a kind of diagram, such as `flowchart`."
 
@@ -117,7 +114,7 @@ explain = |text, source|
 			Ok(n) => (lines.get(n - 1) ?? "").trim()
 			Err(_) => ""
 		}
-		if (first.starts_with("%%{")) directive else no_kind
+		if (first.starts_with("%%{")) Source.directive else no_kind
 	}
 
 message : Mermaid.Problem -> Str
@@ -228,7 +225,7 @@ add = |out, item, probed|
 					(Stroke(s), NoStroke) => ([Tree.attr("stroke", color(s.color)), Tree.attr("stroke-width", Tree.number(s.width))], "")
 					(NoStroke, _) => ([], "")
 				}
-			d = path_data(shape.path)
+			d = Tree.path_data(shape.path)
 			if d == "" or (fill == "none" and stroke.is_empty()) {
 				out
 			} else {
@@ -265,30 +262,12 @@ text_element = |label, probed, more| {
 		attrs: [
 			Tree.attr("x", Tree.number(label.origin.x)),
 			Tree.attr("y", Tree.number(label.origin.y)),
-			# The typeface the labels are measured with; it is not embedded.
-			Tree.attr("font-family", "Inter, sans-serif"),
+			Tree.typeface,
 			Tree.attr("font-size", Tree.number(label.size)),
 			Tree.attr("fill", color(label.color)),
 		].concat(anchor).concat(more).concat(Tree.theme_style([declaration("fill", label.color, probed.color)])),
 		text: Tree.clean(label.text),
 	}
-}
-
-path_data : List(Drawing.Segment) -> Str
-path_data = |path| {
-	pt = |p| "${Tree.number(p.x)} ${Tree.number(p.y)}"
-	Str.join_with(
-		path.map(
-			|segment|
-				match segment {
-					MoveTo(p) => "M${pt(p)}"
-					LineTo(p) => "L${pt(p)}"
-					CubicTo(c) => "C${pt(c.control_1)} ${pt(c.control_2)} ${pt(c.end)}"
-					Close => "Z"
-				},
-		),
-		"",
-	)
 }
 
 ## `#rrggbb`.

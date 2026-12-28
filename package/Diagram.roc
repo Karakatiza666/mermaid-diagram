@@ -8,7 +8,10 @@
 ## and `style` has `var(--mermaid-<name>,<that color>)`. A color that the source sets has no
 ## `style`.
 import mermaid.Mermaid
+import Canvas
+import Charts
 import Graph
+import Source
 import Tree
 
 Diagram :: [].{
@@ -23,14 +26,18 @@ Diagram :: [].{
 
 	## The names of the colors that a page can set, as `--mermaid-<name>`.
 	theme_names : List(Str)
-	theme_names = Graph.theme_names
+	theme_names = Graph.theme_names.concat(Canvas.series_names)
 
 	## The diagram of `source`, or what is wrong with it (one message or more).
 	##
 	## `accTitle:` sets the name of the diagram (`aria-label`; else its kind) and `accDescr:`
 	## or `accDescr { ... }` its description (a `desc` element).
 	draw : Str -> Try(Svg, List(Str))
-	draw = |source| Graph.draw(source)
+	draw = |source|
+		match Charts.kind(source) {
+			Ok(kind) => Charts.draw(kind, source).map_err(messages)
+			Err(_) => Graph.draw(source)
+		}
 
 	## The diagram of `source` as the text of an SVG document.
 	svg : Str -> Try(Str, List(Str))
@@ -39,8 +46,20 @@ Diagram :: [].{
 	## The line and the column (1-based, in bytes) of `text`, a message of `draw(source)`, or
 	## `Err(Unknown)` when no line is known to be its cause.
 	locate : Str, Str -> Try({ line : U64, col : U64 }, [Unknown])
-	locate = |source, text| Graph.locate(source, text)
+	locate = |source, text|
+		match Charts.kind(source) {
+			Ok(kind) => {
+				faults = Charts.draw(kind, source).err_or([])
+				found = faults.find_first(|f| f.text == text).map_err(|_| Unknown)?
+				Ok({ line: found.line, col: found.col })
+			}
+			Err(_) => Graph.locate(source, text)
+		}
 }
+
+## The texts of the faults. Equal texts are one message.
+messages : List(Source.Fault) -> List(Str)
+messages = |faults| faults.fold([], |acc, f| if (acc.contains(f.text)) acc else acc.append(f.text))
 
 ## One of each supported kind draws, with its name; no `id` in any of them, so two on a
 ## page do not clash.

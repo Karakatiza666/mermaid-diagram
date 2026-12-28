@@ -1,5 +1,7 @@
 ## The SVG elements of a diagram, as data, and how numbers, colors and text are written in
 ## them.
+import mermaid.Drawing
+
 Tree :: [].{
 
 	Attr : { name : Str, value : Str }
@@ -53,6 +55,28 @@ Tree :: [].{
 	theme_style = |declarations| {
 		set = declarations.keep_if(|d| d != "")
 		if (set.is_empty()) [] else [Tree.attr("style", Str.join_with(["--mermaid:themed"].concat(set), ";"))]
+	}
+
+	## The typeface the labels are measured with; it is not embedded.
+	typeface : Attr
+	typeface = { name: "font-family", value: "Inter, sans-serif" }
+
+	## The `d` attribute of a path.
+	path_data : List(Drawing.Segment) -> Str
+	path_data = |path| {
+		pt = |p| "${Tree.number(p.x)} ${Tree.number(p.y)}"
+		Str.join_with(
+			path.map(
+				|segment|
+					match segment {
+						MoveTo(p) => "M${pt(p)}"
+						LineTo(p) => "L${pt(p)}"
+						CubicTo(c) => "C${pt(c.control_1)} ${pt(c.control_2)} ${pt(c.end)}"
+						Close => "Z"
+					},
+			),
+			"",
+		)
 	}
 
 	## A number with at most three decimals, no exponent and no `-0`; `0` for one that is not
