@@ -1,14 +1,17 @@
 ## The kinds of diagram that this package reads and draws itself.
 import Canvas
+import GanttDraw
+import GanttParse
 import Pie
 import Source
+import Timeline
 import Tree
 import XyDraw
 import XyParse
 
 Charts :: [].{
 
-	Kind : [XyChart, PieChart]
+	Kind : [XyChart, PieChart, Gantt, TimeLine]
 
 	## The kind of the diagram of `source`, from its first line that is no comment.
 	kind : Str -> Try(Kind, [NoChart])
@@ -19,6 +22,8 @@ Charts :: [].{
 		match Str.from_utf8_lossy(first) {
 			"xychart" | "xychart-beta" => Ok(XyChart)
 			"pie" => Ok(PieChart)
+			"gantt" => Ok(Gantt)
+			"timeline" => Ok(TimeLine)
 			_ => Err(NoChart)
 		}
 	}
@@ -46,6 +51,14 @@ Charts :: [].{
 			PieChart => {
 				chart = Pie.parse(meta.source)?
 				{ canvas: Pie.draw(chart), title: chart.title, name: "Pie chart" }
+			}
+			Gantt => {
+				chart = GanttParse.parse(meta.source)?
+				{ canvas: GanttDraw.draw(chart), title: chart.title, name: "Gantt chart" }
+			}
+			TimeLine => {
+				chart = Timeline.parse(meta.source)?
+				{ canvas: Timeline.draw(chart), title: chart.title, name: "Timeline" }
 			}
 		}
 		full = if (title == "") name else "${name}: ${title.replace_each("\n", " ")}"
