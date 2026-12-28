@@ -1,0 +1,24 @@
+description = "Mermaid text to SVG in pure Roc: charts, Gantt, timelines, flowcharts and more"
+tags = ["mermaid", "svg", "diagram", "chart", "flowchart", "gantt", "visualization", "markdown"]
+license = "UPL-1.0"
+docs = "https://github.com/Karakatiza666/mermaid-diagram#readme"
+examples = '''
+Draw a pie chart as the text of an SVG file. The README shows every kind of diagram.
+
+```roc
+app [main!] {
+	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
+	mermaid_diagram: "<mermaid-diagram URL>",
+}
+
+import cli.Stderr
+import cli.Stdout
+import mermaid_diagram.Diagram
+
+main! = |_args|
+	match Diagram.svg("pie\n \"Cats\" : 3\n \"Dogs\" : 5\n") {
+		Ok(svg) => Stdout.line!(svg)
+		Err(messages) => Stderr.line!(Str.join_with(messages, "\n"))
+	}
+```
+'''
