@@ -198,6 +198,7 @@ A larger chart gives an error, so that a chart cannot take very much time or mem
 | Tasks in a Gantt chart | 300 |
 | Steps on the axis from `tickInterval` | 1000 |
 | Days that `excludes` can add to a task | 3660 days in all |
+| Dates named in `excludes` and `includes` | 400 |
 | Periods and events in a timeline | 100 and 500 |
 
 The largest charts took about one second in our tests. These limits are not for flowcharts and the four other diagrams.
