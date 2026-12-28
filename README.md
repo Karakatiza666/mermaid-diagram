@@ -3,6 +3,9 @@
 A [Roc](https://www.roc-lang.org) package that turns [Mermaid](https://mermaid.js.org) text into an SVG drawing.
 It is pure Roc code: it needs no browser and no JavaScript, and it works with every platform.
 
+This page is also the showcase of the package: on [roc-talon.org](https://roc-talon.org/packages/Karakatiza666/mermaid-diagram) the diagrams on it are drawn by this package.
+GitHub draws them with Mermaid's own JavaScript.
+
 | Kind | First line | Drawn by |
 | --- | --- | --- |
 | [Bar and line charts](#bar-and-line-charts) | `xychart`, `xychart-beta` | this package |
@@ -13,17 +16,228 @@ It is pure Roc code: it needs no browser and no JavaScript, and it works with ev
 
 The same text always gives the same drawing. The drawing does not depend on the date, the time zone or the language of the computer.
 
+## Install
+
+With [Talon](https://roc-talon.org):
+
+```sh
+tln add Karakatiza666/mermaid-diagram
+```
+
+Or write the header line yourself:
+
+```roc
+mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.0/4RQWjKSuKd72zm5oDcRgzjdtP1n1aZjM5f6ggGHtQVj9.tar.zst",
+```
+
+## Showcase
+
+Each block below is Mermaid text of one of the supported kinds.
+The drawings of this package for the same text are SVG files in [tests/golden](tests/golden), with names that start with `show-`.
+
+### Bar and line chart
+
+```mermaid
+xychart-beta
+    title "Cups of coffee sold"
+    x-axis [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    y-axis "Cups" 0 --> 6000
+    bar "This year" [4200, 4500, 4100, 3600, 3100, 2700, 2500, 2800, 3700, 4600, 5200, 5700]
+    line "Last year" [3500, 3800, 3600, 3200, 2600, 2300, 2100, 2200, 3000, 3800, 4400, 5000]
+```
+
+### Horizontal bar chart
+
+```mermaid
+xychart-beta horizontal
+    title "Minutes to get to work"
+    x-axis [Walk, Bicycle, "Tram and train", Bus, Car]
+    y-axis "Minutes" 0 --> 50
+    bar [42, 18, 27, 34, 23]
+```
+
+### Pie chart
+
+```mermaid
+pie showData
+    title Where the hours of a release go
+    "Writing code" : 42
+    "Tests" : 27
+    "Review" : 14
+    "Documentation" : 11
+    "Release" : 6
+```
+
+### Gantt chart
+
+```mermaid
+gantt
+    title A new website in five weeks
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    tickInterval 1week
+    weekday monday
+    excludes weekends
+    section Design
+    Interviews        :done, research, 2026-03-02, 4d
+    Page layouts      :done, layouts, after research, 5d
+    section Build
+    Pages             :active, pages, after layouts, 8d
+    Search            :search, after layouts, 5d
+    Accessibility     :crit, access, after search, 4d
+    section Launch
+    Test with readers :crit, trial, after pages, 4d
+    Go live           :milestone, after trial, 0d
+```
+
+### Timeline
+
+```mermaid
+timeline
+    title People and machines in space
+    section First flights
+        1957 : Sputnik 1
+        1961 : Yuri Gagarin orbits the Earth
+        1969 : Apollo 11 lands on the Moon
+    section Since then
+        1971 : Salyut 1, the first space station
+        1990 : Hubble telescope
+        1998 : International Space Station
+```
+
+### Timeline from top to bottom
+
+```mermaid
+timeline TD
+    title A year of tomatoes
+    section Spring
+        March : Sow the seeds indoors
+        April : Move the plants into larger pots
+        May : Plant them outside : Tie them to canes
+    section Summer
+        June : Water and feed : Remove side shoots
+        August : First harvest
+```
+
+### Flowchart
+
+```mermaid
+flowchart TD
+    Order([Order received]) --> Stock{In stock?}
+    Stock -->|yes| Pay[Take payment]
+    Stock -->|no| Wait[Order from supplier]
+    Wait --> Pay
+    subgraph warehouse [Warehouse]
+        Pack[Pack the box] --> Ship[Hand to courier]
+    end
+    Pay --> Pack
+    Ship --> Done([Delivered])
+```
+
+### Sequence diagram
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant App
+    participant API
+    participant DB as Database
+    User->>App: Sign in
+    App->>API: POST /session
+    API->>DB: Find the account
+    DB-->>API: Account
+    alt password is right
+        API-->>App: 201 with a token
+        App-->>User: Show the start page
+    else password is wrong
+        API-->>App: 401
+        App-->>User: Ask again
+    end
+    Note over App,API: The token ends after one day
+```
+
+### Entity relationship diagram
+
+```mermaid
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ LINE_ITEM : contains
+    PRODUCT ||--o{ LINE_ITEM : "appears in"
+    CATEGORY ||--o{ PRODUCT : groups
+    CUSTOMER {
+        int id PK
+        string name
+        string email UK
+    }
+    ORDER {
+        int id PK
+        int customer_id FK
+        date placed
+    }
+    LINE_ITEM {
+        int order_id FK
+        int product_id FK
+        int quantity
+    }
+    PRODUCT {
+        int id PK
+        string title
+        decimal price
+    }
+```
+
+### Class diagram
+
+```mermaid
+classDiagram
+    class Shape {
+        <<interface>>
+        +area() float
+        +draw()
+    }
+    class Circle {
+        +float radius
+        +area() float
+    }
+    class Rectangle {
+        +float width
+        +float height
+        +area() float
+    }
+    class Canvas {
+        +add(shape)
+        +render()
+    }
+    Shape <|.. Circle
+    Shape <|.. Rectangle
+    Canvas "1" o-- "*" Shape : holds
+```
+
+### State diagram
+
+```mermaid
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Review : submit
+    Review --> Draft : changes wanted
+    Review --> Approved : accept
+    Approved --> Published : publish
+    Published --> Archived : retire
+    Archived --> [*]
+```
+
 ## Use it
 
-There is no release yet. Clone the repository and name the package by its path:
+An app with the package draws a chart like this:
 
 ```roc
 app [main!] {
 	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
-	diagram: "../mermaid-diagram/package/main.roc",
+	mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.0/4RQWjKSuKd72zm5oDcRgzjdtP1n1aZjM5f6ggGHtQVj9.tar.zst",
 }
 
-import diagram.Diagram
+import mermaid_diagram.Diagram
 ```
 
 ```roc
@@ -55,17 +269,6 @@ When you write the tree yourself, escape the texts and the attribute values. `Di
 
 ## Bar and line charts
 
-![A bar chart with a line: sales revenue by month](tests/golden/xy-mermaid.svg)
-
-```
-xychart
-    title "Sales Revenue"
-    x-axis [jan, feb, mar]
-    y-axis "Revenue (in $)" 4000 --> 11000
-    bar [5000, 6000, 7500]
-    line [5000, 6000, 7500]
-```
-
 Supported:
 
 - `xychart` and `xychart-beta`, `vertical` and `horizontal`
@@ -84,16 +287,6 @@ How it draws:
 
 ## Pie charts
 
-![A pie chart: pets](tests/golden/pie-pets.svg)
-
-```
-pie showData
-    title Pets adopted by volunteers
-    "Dogs" : 386
-    "Cats" : 85
-    "Rats" : 15
-```
-
 Supported: `showData`, `title`, and slices with a label in quotes and a number above zero.
 
 How it draws:
@@ -103,18 +296,6 @@ How it draws:
 - Two slices with one label are an error. Mermaid keeps only the first one.
 
 ## Gantt charts
-
-![A Gantt chart with four sections](tests/golden/gantt-mermaid.svg)
-
-```
-gantt
-    title A plan
-    excludes weekends
-    section Design
-    Draft  : done, d1, 2024-01-08, 3d
-    Review : crit, after d1, 2d
-    Ready  : milestone, 0d
-```
 
 Supported:
 
@@ -137,27 +318,11 @@ A `%` in the text of a task stays. It does not start a comment. `%%` does.
 
 ## Timelines
 
-![A timeline: history of social media](tests/golden/timeline-mermaid.svg)
-
-```
-timeline
-    title History of Social Media Platform
-    2002 : LinkedIn
-    2004 : Facebook : Google
-         : Orkut
-```
-
 Supported: `title`, `section`, `timeline LR`, `timeline TD`, periods with any number of events, and events on lines of their own.
 
 Each section has a color. Without sections, each period has one.
 
 ## Flowcharts and other diagrams
-
-![A flowchart: sign in](tests/golden/flowchart.svg)
-![A sequence diagram: a browser and a server](tests/golden/sequence.svg)
-![An entity relationship diagram: customers and orders](tests/golden/entity.svg)
-![A class diagram: animals](tests/golden/class.svg)
-![A state diagram: idle and working](tests/golden/state.svg)
 
 The `mermaid` package of roc-graph-layout, version 0.5.0, reads and places these diagrams.
 [Its documentation](https://github.com/lukewilliamboswell/roc-graph-layout) says what it supports.
@@ -264,9 +429,11 @@ tools/roc/roc check package/main.roc
 tools/roc/roc test package/main.roc
 tools/roc/roc build --opt=dev --output=.tmp/svg examples/svg.roc
 tests/golden.sh .tmp/svg                       # draw tests/charts, compare with tests/golden
+python3 -I scripts/check-readme.py             # the diagrams of this file are tests/charts/show-*.mmd
 python3 -I tests/fuzz.py .tmp/svg .tmp/fuzz    # random charts, valid and broken
 python3 -I tests/overlap.py CHROME Inter-Regular.ttf .tmp/fuzz/*.svg    # in Chromium: no text covers another or leaves the picture
 tests/compare/run.sh BOINK_DIR FILE.mmd...     # the same drawings as packages/diagram of Boink
+ROC=tools/roc/roc scripts/release.sh VERSION   # the bundle of a release, in dist/VERSION
 ```
 
 ## License

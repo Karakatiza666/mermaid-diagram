@@ -1,5 +1,6 @@
 # The format, the checks and the expects of the package on the pinned Roc nightly (.roc-version),
-# then the golden drawings and random charts with the example program.
+# then the golden drawings and random charts with the example program, and the diagrams of the
+# README.
 name: ci
 on:
   push:
@@ -13,6 +14,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: The diagrams of the README are those of tests/charts
+        run: python3 -I scripts/check-readme.py
       - name: Fetch Roc
         run: scripts/fetch-roc.sh
       - name: The package header pins the nightly of .roc-version
