@@ -1,0 +1,31 @@
+# The format, the checks and the expects of the package on the pinned Roc nightly (.roc-version),
+# then the golden drawings and random charts with the example program.
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch Roc
+        run: scripts/fetch-roc.sh
+      - name: The package header pins the nightly of .roc-version
+        run: grep -qF "roc: \"$(cat .roc-version)\"" package/main.roc
+      - name: roc fmt, roc check and roc test
+        run: |
+          set -euo pipefail
+          tools/roc/roc fmt --check package examples tests/compare
+          tools/roc/roc check package/main.roc
+          tools/roc/roc test package/main.roc
+      - name: Build the example program
+        run: mkdir -p .tmp && tools/roc/roc build --opt=dev --output=.tmp/svg examples/svg.roc
+      - name: Golden drawings
+        run: tests/golden.sh .tmp/svg
+      - name: Random charts
+        run: python3 -I tests/fuzz.py .tmp/svg .tmp/fuzz 2000
