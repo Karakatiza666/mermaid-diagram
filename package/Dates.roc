@@ -5,7 +5,7 @@ Dates :: [].{
 
 	Time : I64
 
-	## A calendar day; `year` is from 1 to 9999.
+	## A calendar day. `year` is from 1 to 9999.
 	Day : { year : I64, month : I64, day : I64 }
 
 	Unit : [Millisecond, Second, Minute, Hour, Day, Week, Month, Year]

@@ -116,7 +116,7 @@ Source :: [].{
 	Line : { line : U64, col : U64, text : Str }
 
 	## The lines of a chart, trimmed, without blank lines and comments, from the first line that
-	## is no comment. A comment starts with `%%`; in a line that starts with a quote it can start
+	## is no comment. A comment starts with `%%`. In a line that starts with a quote it can start
 	## only after the quoted text.
 	lines : Str -> List(Line)
 	lines = |source| {

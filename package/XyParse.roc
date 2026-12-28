@@ -289,7 +289,7 @@ shown_sign = |t|
 		_ => "the end of the line"
 	}
 
-## A quoted string, or the words up to a sign or the end of the line; `""` for neither.
+## A quoted string, or the words up to a sign or the end of the line. `""` stands for neither.
 text_at : List(Token), U64 -> Try({ text : Str, next : U64 }, Fault)
 text_at = |all, at| {
 	first = token(all, at)

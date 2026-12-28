@@ -30,7 +30,7 @@ Diagram :: [].{
 
 	## The diagram of `source`, or what is wrong with it (one message or more).
 	##
-	## `accTitle:` sets the name of the diagram (`aria-label`; else its kind) and `accDescr:`
+	## `accTitle:` sets the name of the diagram (`aria-label`, else its kind and its title) and `accDescr:`
 	## or `accDescr { ... }` its description (a `desc` element).
 	draw : Str -> Try(Svg, List(Str))
 	draw = |source|

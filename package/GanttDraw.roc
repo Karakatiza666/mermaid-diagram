@@ -70,7 +70,7 @@ rectangle = |x, y, width, height| Drawing.rectangle({ x, y, width, height })
 ## The days off, and a band behind the name of each section.
 backdrop : Canvas, GanttParse.Chart, Plan -> Canvas
 backdrop = |canvas, chart, plan| {
-	# Neighbouring days are one shape.
+	# Neighboring days are one shape.
 	runs = chart.days_off.fold(
 		[],
 		|acc, day|

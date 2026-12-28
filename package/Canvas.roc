@@ -34,7 +34,7 @@ Canvas :: { elements : List(Tree.Element), box : Bounds }.{
 	group = { name: "group", value: "#f0f1f6" }
 
 	## The colors of data series. Each has a contrast of 3:1 or more to white, #eef8fb and
-	## #162346, and two neighbours differ for readers with any kind of color blindness.
+	## #162346, and two neighbors differ with protanopia, deuteranopia and tritanopia.
 	series_colors : List(Str)
 	series_colors = ["#1b8eec", "#e55616", "#8c5cad", "#3f9a6f", "#e243da", "#b24f63", "#675afa", "#f24b8e"]
 
@@ -103,7 +103,7 @@ Canvas :: { elements : List(Tree.Element), box : Bounds }.{
 	plain : Str, F64, F64, F64 -> Label
 	plain = |content, x, y, size| { text: content, x, y, size, align: Start, bold: Bool.False, turn: 0 }
 
-	## Lines of text one below the other; `label` is the first, without its text.
+	## Lines of text one below the other. `label` is the first line, without its text.
 	lines : Canvas, List(Str), Label -> Canvas
 	lines = |canvas, all, label|
 		all.fold_with_index(canvas, |acc, line_text, i| Canvas.text(acc, { ..label, text: line_text, y: label.y + i.to_f64() * label.size * Letters.line_height }))

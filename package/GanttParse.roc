@@ -17,7 +17,7 @@ GanttParse :: [].{
 	Chart : {
 		title : Str,
 
-		## The names of the sections; `section` of a task counts from 1, and 0 is no section.
+		## The names of the sections. `section` of a task counts from 1, and 0 is no section.
 		sections : List(Str),
 		tasks : List(Task),
 		axis_format : Try(List(Dates.Token), [Default]),

@@ -102,7 +102,7 @@ statement = |text| {
 }
 
 ## The text in the quotes at the start of `text`, and what follows. A `\` takes the next
-## character as it is; `\n` is a line break.
+## character as it is, and `\n` is a line break.
 quoted : Str -> Try({ inside : Str, after : Str }, Str)
 quoted = |text| {
 	bytes = text.to_utf8()
@@ -154,7 +154,7 @@ polar : F64, F64 -> Canvas.Point
 polar = |angle, r| { x: r * F64.sin(angle), y: -r * F64.cos(angle) }
 
 ## The color of slice `i`. When the last slice would have the color of the first one, its
-## neighbour, it takes another one.
+## neighbor, it takes another one.
 slice_ink : U64, U64 -> Canvas.Ink
 slice_ink = |i, count| if (i > 0 and i + 1 == count and i % Canvas.series_colors.len() == 0) Canvas.series(3) else Canvas.series(i)
 
@@ -267,7 +267,7 @@ expect read("pie showData\n title A\n \"a: b\" : 1") == Chart({ title: "A", has_
 expect read("pie\n \"a\" : 1\n \"a\" : 2\n b : 3\n") == Faults([3, 4], ["A second slice `a`: give each slice its own label.", "`b : 3` is no statement of a pie chart: `title`, or a label in quotes with its value."])
 expect [1, 0.5, 0.33333, 0.00001, 0.99999].map(percent) == ["100.0%", "50.0%", "33.3%", "<0.1%", ">99.9%"]
 
-## The slices go once around, and no slice has the color of its neighbour.
+## The slices go once around, and no slice has the color of its neighbor.
 expect {
 	chart = |n| { title: "", has_values: Bool.False, slices: List.repeat({ label: "a", value: 0.1, written: "0.1" }, n) }
 	[1, 2, 7, 8, 9, 17, 50].all(

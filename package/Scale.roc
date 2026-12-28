@@ -77,7 +77,7 @@ largest = 1.0e100
 smallest : F64
 smallest = 1.0e-100
 
-## `size` is `digit` times 10 to the power `exponent`; `digit` is 1, 2 or 5.
+## `size` is `digit` times 10 to the power `exponent`. `digit` is 1, 2 or 5.
 Step : { size : F64, digit : I64, exponent : I64 }
 
 ## How the labels of an axis are written: in full, in full with commas, with a letter for a
@@ -222,7 +222,7 @@ expect labels(1000000, 1000004) == ["1,000,000", "1,000,001", "1,000,002", "1,00
 expect labels(0, 0) == ["0", "0.2", "0.4", "0.6", "0.8", "1"]
 expect labels(-8, -8) == ["-12", "-10", "-8", "-6", "-4"]
 
-## Fixed ends stay; the steps are between them.
+## Fixed ends stay, and the steps are between them.
 expect {
 	a = Scale.axis({ low: 4000, high: 11500, fixed: Bool.True, count: 5, min_step: 0 })
 	a.low == 4000 and a.high == 11500 and a.ticks.map(|t| t.label) == ["4,000", "6,000", "8,000", "10,000"]
