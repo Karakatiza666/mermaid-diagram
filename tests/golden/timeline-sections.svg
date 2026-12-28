@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -51.46 735.75 407.21" width="735.75" height="407.21" role="img" aria-label="Timeline: England's History Timeline" style="max-width: 100%; height: auto">
+<path d="M-17 -51.46L718.75 -51.46L718.75 355.75L-17 355.75Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 98.5L702 98.5" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M695 93.5L702 98.5L695 103.5" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M4 0L332 0C334.209 0 336 1.791 336 4L336 30.25C336 32.459 334.209 34.25 332 34.25L4 34.25C1.791 34.25 0 32.459 0 30.25L0 4C0 1.791 1.791 0 4 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="168" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Stone Age</text>
+<path d="M0 31.25L336 31.25L336 34.25L0 34.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M80 98.5L80 183.25" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 80.5L80 98.5" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 46.25L156 46.25C158.209 46.25 160 48.041 160 50.25L160 76.5C160 78.709 158.209 80.5 156 80.5L4 80.5C1.791 80.5 0 78.709 0 76.5L0 50.25C0 48.041 1.791 46.25 4 46.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="80" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">7600 BC</text>
+<path d="M85 98.5C85 101.261 82.761 103.5 80 103.5C77.239 103.5 75 101.261 75 98.5C75 95.739 77.239 93.5 80 93.5C82.761 93.5 85 95.739 85 98.5Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M0 116.5L160 116.5L160 183.25L0 183.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M0 116.5L4 116.5L4 183.25L0 183.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="13" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Britain's oldest known</text>
+<text x="13" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">house was built in</text>
+<text x="13" y="170.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Orkney, Scotland</text>
+<path d="M256 98.5L256 232" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M256 80.5L256 98.5" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M180 46.25L332 46.25C334.209 46.25 336 48.041 336 50.25L336 76.5C336 78.709 334.209 80.5 332 80.5L180 80.5C177.791 80.5 176 78.709 176 76.5L176 50.25C176 48.041 177.791 46.25 180 46.25Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="256" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">6000 BC</text>
+<path d="M261 98.5C261 101.261 258.761 103.5 256 103.5C253.239 103.5 251 101.261 251 98.5C251 95.739 253.239 93.5 256 93.5C258.761 93.5 261 95.739 261 98.5Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M176 116.5L336 116.5L336 232L176 232Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M176 116.5L180 116.5L180 232L176 232Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="189" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Sea levels rise and</text>
+<text x="189" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Britain becomes an</text>
+<text x="189" y="170.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">island.</text>
+<text x="189" y="187.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">The people who live</text>
+<text x="189" y="203.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">here are</text>
+<text x="189" y="219.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">hunter-gatherers.</text>
+<path d="M356 0L684 0C686.209 0 688 1.791 688 4L688 30.25C688 32.459 686.209 34.25 684 34.25L356 34.25C353.791 34.25 352 32.459 352 30.25L352 4C352 1.791 353.791 0 356 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="520" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bronze Age</text>
+<path d="M352 31.25L688 31.25L688 34.25L352 34.25Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M432 98.5L432 290.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M432 80.5L432 98.5" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M356 46.25L508 46.25C510.209 46.25 512 48.041 512 50.25L512 76.5C512 78.709 510.209 80.5 508 80.5L356 80.5C353.791 80.5 352 78.709 352 76.5L352 50.25C352 48.041 353.791 46.25 356 46.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="432" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2300 BC</text>
+<path d="M437 98.5C437 101.261 434.761 103.5 432 103.5C429.239 103.5 427 101.261 427 98.5C427 95.739 429.239 93.5 432 93.5C434.761 93.5 437 95.739 437 98.5Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M352 116.5L512 116.5L512 215.75L352 215.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M352 116.5L356 116.5L356 215.75L352 215.75Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="365" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">People arrive from</text>
+<text x="365" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Europe and settle in</text>
+<text x="365" y="170.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Britain.</text>
+<text x="365" y="187.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">They bring farming</text>
+<text x="365" y="203.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">and metalworking.</text>
+<path d="M352 223.75L512 223.75L512 290.5L352 290.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M352 223.75L356 223.75L356 290.5L352 290.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="365" y="245.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">New styles of pottery</text>
+<text x="365" y="261.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">and ways of burying</text>
+<text x="365" y="278.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">the dead appear.</text>
+<path d="M608 98.5L608 339.25" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M608 80.5L608 98.5" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M532 46.25L684 46.25C686.209 46.25 688 48.041 688 50.25L688 76.5C688 78.709 686.209 80.5 684 80.5L532 80.5C529.791 80.5 528 78.709 528 76.5L528 50.25C528 48.041 529.791 46.25 532 46.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="608" y="68.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2200 BC</text>
+<path d="M613 98.5C613 101.261 610.761 103.5 608 103.5C605.239 103.5 603 101.261 603 98.5C603 95.739 605.239 93.5 608 93.5C610.761 93.5 613 95.739 613 98.5Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M528 116.5L688 116.5L688 232L528 232Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M528 116.5L532 116.5L532 232L528 232Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="541" y="138.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">The last major</text>
+<text x="541" y="154.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">building works are</text>
+<text x="541" y="170.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">completed at</text>
+<text x="541" y="187.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Stonehenge.</text>
+<text x="541" y="203.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">People now bury their</text>
+<text x="541" y="219.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">dead in stone circles.</text>
+<path d="M528 240L688 240L688 339.25L528 339.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M528 240L532 240L532 339.25L528 339.25Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="541" y="261.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">The first metal objects</text>
+<text x="541" y="278.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">are made in Britain.</text>
+<text x="541" y="294.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Some other nice</text>
+<text x="541" y="310.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">things happen. It is a</text>
+<text x="541" y="326.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">good time to be alive.</text>
+<text x="350.875" y="-18" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">England's History Timeline</text>
+</svg>

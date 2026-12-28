@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-251.191 -51.96 899.927 289.96" width="899.927" height="289.96" role="img" aria-label="Gantt chart: Tasks from one hour to twelve years, and names that do not fit in one line" style="max-width: 100%; height: auto">
+<path d="M-251.191 -51.96L648.736 -51.96L648.736 238L-251.191 238Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M-235.191 83.75L600 83.75L600 109.75L-235.191 109.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M0 0L0 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="0" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2010-01-01</text>
+<path d="M99.931 0L99.931 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="99.931" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2012-01-01</text>
+<path d="M199.998 0L199.998 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="199.998" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2014-01-01</text>
+<path d="M299.929 0L299.929 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="299.929" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2016-01-01</text>
+<path d="M399.996 0L399.996 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="399.996" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2018-01-01</text>
+<path d="M499.927 0L499.927 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="499.927" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2020-01-01</text>
+<path d="M599.994 0L599.994 167.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="599.994" y="186.5" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2022-01-01</text>
+<path d="M0 167.5L600 167.5" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-12" y="17.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">A name that is far too long for the</text>
+<text x="-12" y="33.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">column at the left of the chart, so it</text>
+<text x="-12" y="49.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">goes on in more lines</text>
+<path d="M3 21.875L596.994 21.875C598.651 21.875 599.994 23.218 599.994 24.875L599.994 32.875C599.994 34.532 598.651 35.875 596.994 35.875L3 35.875C1.343 35.875 0 34.532 0 32.875L0 24.875C0 23.218 1.343 21.875 3 21.875Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="-12" y="75.43" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Short</text>
+<path d="M600.994 63.75L600.994 63.75C601.547 63.75 601.994 64.198 601.994 64.75L601.994 76.75C601.994 77.302 601.547 77.75 600.994 77.75L600.994 77.75C600.442 77.75 599.994 77.302 599.994 76.75L599.994 64.75C599.994 64.198 600.442 63.75 600.994 63.75Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="-229.191" y="101.43" font-family="Inter, sans-serif" font-size="13" fill="#28253d" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">A section with a long name that goes over the whole width of the chart and on</text>
+<text x="-12" y="127.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Averylongwordwithoutanyblanksth</text>
+<text x="-12" y="143.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">atmustbebrokensomewhereinthemi</text>
+<text x="-12" y="159.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">ddle</text>
+<path d="M102.931 129.125L171.81 129.125C174.848 129.125 177.31 131.587 177.31 134.625L177.31 142.625C177.31 145.663 174.848 148.125 171.81 148.125L102.931 148.125C99.893 148.125 97.431 145.663 97.431 142.625L97.431 134.625C97.431 131.587 99.893 129.125 102.931 129.125Z" fill="#ffffff" stroke="#b24f63" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-series-6,#b24f63)"/>
+<path d="M102.931 131.625L171.81 131.625C173.467 131.625 174.81 132.968 174.81 134.625L174.81 142.625C174.81 144.282 173.467 145.625 171.81 145.625L102.931 145.625C101.274 145.625 99.931 144.282 99.931 142.625L99.931 134.625C99.931 132.968 101.274 131.625 102.931 131.625Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M181.81 133.625L190.81 138.625L181.81 143.625Z" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<path d="M197.81 132.625L197.81 140.125" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M197.81 142.325L197.81 144.125" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M3 204.5L19 204.5C20.657 204.5 22 205.843 22 207.5L22 215.5C22 217.157 20.657 218.5 19 218.5L3 218.5C1.343 218.5 0 217.157 0 215.5L0 207.5C0 205.843 1.343 204.5 3 204.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="28" y="216.18" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Task</text>
+<path d="M82.705 204.5L98.705 204.5C100.362 204.5 101.705 205.843 101.705 207.5L101.705 215.5C101.705 217.157 100.362 218.5 98.705 218.5L82.705 218.5C81.048 218.5 79.705 217.157 79.705 215.5L79.705 207.5C79.705 205.843 81.048 204.5 82.705 204.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M108.705 206.5L117.705 211.5L108.705 216.5Z" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)"/>
+<text x="125.705" y="216.18" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Active</text>
+<path d="M189.38 202L205.38 202C208.418 202 210.88 204.462 210.88 207.5L210.88 215.5C210.88 218.538 208.418 221 205.38 221L189.38 221C186.342 221 183.88 218.538 183.88 215.5L183.88 207.5C183.88 204.462 186.342 202 189.38 202Z" fill="#ffffff" stroke="#b24f63" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-series-6,#b24f63)"/>
+<path d="M189.38 204.5L205.38 204.5C207.037 204.5 208.38 205.843 208.38 207.5L208.38 215.5C208.38 217.157 207.037 218.5 205.38 218.5L189.38 218.5C187.723 218.5 186.38 217.157 186.38 215.5L186.38 207.5C186.38 205.843 187.723 204.5 189.38 204.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M217.38 205.5L217.38 213" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M217.38 215.2L217.38 217" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<text x="224.38" y="216.18" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Critical</text>
+<text x="198.773" y="-18.5" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Tasks from one hour to twelve years, and names that do not fit in one line</text>
+</svg>

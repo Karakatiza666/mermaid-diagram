@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60.63 -51.96 695.59 115.96" width="695.59" height="115.96" role="img" aria-label="Gantt chart: A step for each day" style="max-width: 100%; height: auto">
+<path d="M-60.63 -51.96L634.96 -51.96L634.96 64L-60.63 64Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 0L0 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="0" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">01 Jan</text>
+<path d="M10 0L10 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M20 0L20 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M30 0L30 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M40 0L40 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M50 0L50 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M60 0L60 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="60" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">07 Jan</text>
+<path d="M70 0L70 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 0L80 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M90 0L90 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M100 0L100 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M110 0L110 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M120 0L120 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="120" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">13 Jan</text>
+<path d="M130 0L130 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M140 0L140 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M150 0L150 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M160 0L160 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M170 0L170 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M180 0L180 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="180" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">19 Jan</text>
+<path d="M190 0L190 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M200 0L200 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M210 0L210 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M220 0L220 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M230 0L230 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M240 0L240 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="240" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">25 Jan</text>
+<path d="M250 0L250 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M260 0L260 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M270 0L270 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M280 0L280 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M290 0L290 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M300 0L300 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="300" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">31 Jan</text>
+<path d="M310 0L310 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M320 0L320 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M330 0L330 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M340 0L340 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M350 0L350 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M360 0L360 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="360" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">06 Feb</text>
+<path d="M370 0L370 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M380 0L380 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M390 0L390 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M400 0L400 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M410 0L410 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M420 0L420 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="420" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">12 Feb</text>
+<path d="M430 0L430 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M440 0L440 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M450 0L450 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M460 0L460 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M470 0L470 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M480 0L480 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="480" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18 Feb</text>
+<path d="M490 0L490 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M500 0L500 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M510 0L510 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M520 0L520 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M530 0L530 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M540 0L540 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="540" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">24 Feb</text>
+<path d="M550 0L550 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M560 0L560 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M570 0L570 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M580 0L580 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M590 0L590 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M600 0L600 26" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="600" y="45" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">01 Mar</text>
+<path d="M0 26L600 26" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-12" y="17.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Work</text>
+<path d="M3 6L597 6C598.657 6 600 7.343 600 9L600 17C600 18.657 598.657 20 597 20L3 20C1.343 20 0 18.657 0 17L0 9C0 7.343 1.343 6 3 6Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="287.165" y="-18.5" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">A step for each day</text>
+</svg>

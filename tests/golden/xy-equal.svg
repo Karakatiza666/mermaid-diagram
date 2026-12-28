@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-53.616 -23.32 670.116 436.5" width="670.116" height="436.5" role="img" aria-label="XY chart" style="max-width: 100%; height: auto">
+<path d="M-53.616 -23.32L616.5 -23.32L616.5 413.18L-53.616 413.18Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="324.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0.4M</text>
+<path d="M0 266.667L600 266.667" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="270.987" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0.6M</text>
+<path d="M0 213.333L600 213.333" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="217.653" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0.8M</text>
+<path d="M0 160L600 160" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="164.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1M</text>
+<path d="M0 106.667L600 106.667" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="110.987" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1.2M</text>
+<path d="M0 53.333L600 53.333" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="57.653" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1.4M</text>
+<path d="M0 0L600 0" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="4.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1.6M</text>
+<path d="M131.25 320L131.25 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="131.25" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">10</text>
+<path d="M243.75 320L243.75 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="243.75" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">12</text>
+<path d="M356.25 320L356.25 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="356.25" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">14</text>
+<path d="M468.75 320L468.75 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="468.75" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">16</text>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M75 160L225 160L375 160L525 160" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M79.5 160C79.5 162.485 77.485 164.5 75 164.5C72.515 164.5 70.5 162.485 70.5 160C70.5 157.515 72.515 155.5 75 155.5C77.485 155.5 79.5 157.515 79.5 160Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M229.5 160C229.5 162.485 227.485 164.5 225 164.5C222.515 164.5 220.5 162.485 220.5 160C220.5 157.515 222.515 155.5 225 155.5C227.485 155.5 229.5 157.515 229.5 160Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M379.5 160C379.5 162.485 377.485 164.5 375 164.5C372.515 164.5 370.5 162.485 370.5 160C370.5 157.515 372.515 155.5 375 155.5C377.485 155.5 379.5 157.515 379.5 160Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M529.5 160C529.5 162.485 527.485 164.5 525 164.5C522.515 164.5 520.5 162.485 520.5 160C520.5 157.515 522.515 155.5 525 155.5C527.485 155.5 529.5 157.515 529.5 160Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="300" y="366" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Hour</text>
+<path d="M0 389.25L22 389.25" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M15.5 389.25C15.5 391.735 13.485 393.75 11 393.75C8.515 393.75 6.5 391.735 6.5 389.25C6.5 386.765 8.515 384.75 11 384.75C13.485 384.75 15.5 386.765 15.5 389.25Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="28" y="393.93" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Load</text>
+</svg>

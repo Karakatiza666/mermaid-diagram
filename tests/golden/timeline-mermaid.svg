@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -52.46 735.75 215.71" width="735.75" height="215.71" role="img" aria-label="Timeline: History of Social Media Platform" style="max-width: 100%; height: auto">
+<path d="M-17 -52.46L718.75 -52.46L718.75 163.25L-17 163.25Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 52.25L702 52.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M695 47.25L702 52.25L695 57.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 52.25L80 104.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 34.25L80 52.25" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 0L156 0C158.209 0 160 1.791 160 4L160 30.25C160 32.459 158.209 34.25 156 34.25L4 34.25C1.791 34.25 0 32.459 0 30.25L0 4C0 1.791 1.791 0 4 0Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="80" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2002</text>
+<path d="M85 52.25C85 55.011 82.761 57.25 80 57.25C77.239 57.25 75 55.011 75 52.25C75 49.489 77.239 47.25 80 47.25C82.761 47.25 85 49.489 85 52.25Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M0 70.25L160 70.25L160 104.5L0 104.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M0 70.25L4 70.25L4 104.5L0 104.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="13" y="92.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">LinkedIn</text>
+<path d="M256 52.25L256 146.75" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M256 34.25L256 52.25" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M180 0L332 0C334.209 0 336 1.791 336 4L336 30.25C336 32.459 334.209 34.25 332 34.25L180 34.25C177.791 34.25 176 32.459 176 30.25L176 4C176 1.791 177.791 0 180 0Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="256" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2004</text>
+<path d="M261 52.25C261 55.011 258.761 57.25 256 57.25C253.239 57.25 251 55.011 251 52.25C251 49.489 253.239 47.25 256 47.25C258.761 47.25 261 49.489 261 52.25Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M176 70.25L336 70.25L336 104.5L176 104.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M176 70.25L180 70.25L180 104.5L176 104.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="189" y="92.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Facebook</text>
+<path d="M176 112.5L336 112.5L336 146.75L176 146.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M176 112.5L180 112.5L180 146.75L176 146.75Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="189" y="134.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Google</text>
+<path d="M432 52.25L432 104.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M432 34.25L432 52.25" fill="none" stroke="#8c5cad" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-3,#8c5cad)"/>
+<path d="M356 0L508 0C510.209 0 512 1.791 512 4L512 30.25C512 32.459 510.209 34.25 508 34.25L356 34.25C353.791 34.25 352 32.459 352 30.25L352 4C352 1.791 353.791 0 356 0Z" fill="#ffffff" stroke="#8c5cad" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-3,#8c5cad)"/>
+<text x="432" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2005</text>
+<path d="M437 52.25C437 55.011 434.761 57.25 432 57.25C429.239 57.25 427 55.011 427 52.25C427 49.489 429.239 47.25 432 47.25C434.761 47.25 437 49.489 437 52.25Z" fill="#8c5cad" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M352 70.25L512 70.25L512 104.5L352 104.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M352 70.25L356 70.25L356 104.5L352 104.5Z" fill="#8c5cad" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad)"/>
+<text x="365" y="92.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">YouTube</text>
+<path d="M608 52.25L608 104.5" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M608 34.25L608 52.25" fill="none" stroke="#3f9a6f" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-4,#3f9a6f)"/>
+<path d="M532 0L684 0C686.209 0 688 1.791 688 4L688 30.25C688 32.459 686.209 34.25 684 34.25L532 34.25C529.791 34.25 528 32.459 528 30.25L528 4C528 1.791 529.791 0 532 0Z" fill="#ffffff" stroke="#3f9a6f" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-4,#3f9a6f)"/>
+<text x="608" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2006</text>
+<path d="M613 52.25C613 55.011 610.761 57.25 608 57.25C605.239 57.25 603 55.011 603 52.25C603 49.489 605.239 47.25 608 47.25C610.761 47.25 613 49.489 613 52.25Z" fill="#3f9a6f" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-4,#3f9a6f);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M528 70.25L688 70.25L688 104.5L528 104.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M528 70.25L532 70.25L532 104.5L528 104.5Z" fill="#3f9a6f" style="--mermaid:themed;fill:var(--mermaid-series-4,#3f9a6f)"/>
+<text x="541" y="92.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Twitter</text>
+<text x="350.875" y="-19" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">History of Social Media Platform</text>
+</svg>

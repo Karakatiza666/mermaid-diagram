@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46.896 -81.39 663.396 466.64" width="663.396" height="466.64" role="img" aria-label="XY chart: Smallest AI models scoring above 60% on MMLU" style="max-width: 100%; height: auto">
+<path d="M-46.896 -81.39L616.5 -81.39L616.5 385.25L-46.896 385.25Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="324.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0</text>
+<path d="M0 213.333L600 213.333" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="217.653" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">200</text>
+<path d="M0 106.667L600 106.667" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="110.987" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">400</text>
+<path d="M0 0L600 0" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="4.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">600</text>
+<text x="60" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Apr 2022</text>
+<text x="180" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Feb 2023</text>
+<text x="300" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Jul 2023</text>
+<text x="420" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Sep 2023</text>
+<text x="540" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Apr 2024</text>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M60 32L180 285.333L300 301.867L420 316.267L540 317.973" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M64.5 32C64.5 34.485 62.485 36.5 60 36.5C57.515 36.5 55.5 34.485 55.5 32C55.5 29.515 57.515 27.5 60 27.5C62.485 27.5 64.5 29.515 64.5 32Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M184.5 285.333C184.5 287.819 182.485 289.833 180 289.833C177.515 289.833 175.5 287.819 175.5 285.333C175.5 282.848 177.515 280.833 180 280.833C182.485 280.833 184.5 282.848 184.5 285.333Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M304.5 301.867C304.5 304.352 302.485 306.367 300 306.367C297.515 306.367 295.5 304.352 295.5 301.867C295.5 299.381 297.515 297.367 300 297.367C302.485 297.367 304.5 299.381 304.5 301.867Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M424.5 316.267C424.5 318.752 422.485 320.767 420 320.767C417.515 320.767 415.5 318.752 415.5 316.267C415.5 313.781 417.515 311.767 420 311.767C422.485 311.767 424.5 313.781 424.5 316.267Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M544.5 317.973C544.5 320.459 542.485 322.473 540 322.473C537.515 322.473 535.5 320.459 535.5 317.973C535.5 315.488 537.515 313.473 540 313.473C542.485 313.473 544.5 315.488 544.5 317.973Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="60" y="22" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">PaLM</text>
+<text x="180" y="303.973" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">LLaMA-65B</text>
+<text x="300" y="291.867" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Llama 2 34B</text>
+<text x="420" y="306.267" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Mistral 7B</text>
+<text x="540" y="307.973" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Phi-3-mini</text>
+<text x="-30.896" y="-17.32" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Parameters (B)</text>
+<text x="300" y="366" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Date</text>
+<text x="284.802" y="-47.93" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Smallest AI models scoring above 60% on MMLU</text>
+</svg>

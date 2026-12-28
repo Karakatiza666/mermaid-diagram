@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-39.324 -58.78 655.824 417.78" width="655.824" height="417.78" role="img" aria-label="XY chart: Values outside the range" style="max-width: 100%; height: auto">
+<path d="M-39.324 -58.78L616.5 -58.78L616.5 359L-39.324 359Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="324.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0</text>
+<path d="M0 240L600 240" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="244.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">10</text>
+<path d="M0 160L600 160" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="164.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">20</text>
+<path d="M0 80L600 80" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="84.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">30</text>
+<path d="M0 0L600 0" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="4.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">40</text>
+<text x="100" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">a</text>
+<text x="300" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">b</text>
+<text x="500" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">c</text>
+<path d="M78 320L78 283C78 281.343 79.343 280 81 280L119 280C120.657 280 122 281.343 122 283L122 320ZM278 320L278 203C278 201.343 279.343 200 281 200L319 200C320.657 200 322 201.343 322 203L322 320ZM478 320L478 67C478 65.343 479.343 64 481 64L519 64C520.657 64 522 65.343 522 67L522 320Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="288.588" y="-25.32" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Values outside the range</text>
+</svg>

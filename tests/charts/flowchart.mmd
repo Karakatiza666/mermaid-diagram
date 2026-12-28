@@ -1,0 +1,6 @@
+flowchart LR
+  accTitle: Sign in
+  accDescr: How a person signs in.
+  A[Open the page] --> B{Signed in?}
+  B -->|yes| C[Show the page]
+  B -->|no| D[Ask for the password] --> B

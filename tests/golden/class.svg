@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 116.484 274" width="116.484" height="274" role="img" aria-label="Class diagram" style="max-width: 100%; height: auto">
+<path d="M4 4L120.484 4L120.484 278L4 278Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M16 16L116.484 16L116.484 122L16 122Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M18.655 162L113.829 162L113.829 274L18.655 274Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M62.242 135.25L62.242 158" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M62.242 127.25L56.242 135.25L68.242 135.25Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M12 12L112.484 12L112.484 118L12 118Z" fill="#fdf4ff" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff);stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M12 12L112.484 12L112.484 53L12 53Z" fill="#fdf4ff" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff)"/>
+<text x="62.242" y="38" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Animal</text>
+<path d="M12 53L112.484 53" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<text x="24" y="79" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+int age</text>
+<path d="M12 94L112.484 94" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M12 12L112.484 12L112.484 118L12 118Z" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M14.655 158L109.829 158L109.829 270L14.655 270Z" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa);stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M14.655 158L109.829 158L109.829 199L14.655 199Z" fill="#f0fdfa" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa)"/>
+<text x="62.242" y="184" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Duck</text>
+<path d="M14.655 199L109.829 199" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M14.655 223L109.829 223" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<text x="26.655" y="255" font-family="Inter, sans-serif" font-size="14" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">+swim()</text>
+<path d="M14.655 158L109.829 158L109.829 270L14.655 270Z" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+</svg>

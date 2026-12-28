@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 134.969 449" width="134.969" height="449" role="img" aria-label="Entity relationship diagram" style="max-width: 100%; height: auto">
+<path d="M4 4L138.969 4L138.969 453L4 453Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M16 16L134.969 16L134.969 93L16 93Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M25.484 194L125.484 194L125.484 271L25.484 271Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M25.484 372L125.484 372L125.484 449L25.484 449Z" fill="#f0f0f0" stroke="#f0f0f0" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#f0f0f0);stroke:var(--mermaid-background,#f0f0f0)"/>
+<path d="M71.484 89L71.484 190" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M80.484 98L62.484 98" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M80.484 104L62.484 104" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M62.484 190L71.484 172L80.484 190M71.484 190L71.484 168" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M77.484 162C77.484 165.314 74.798 168 71.484 168C68.171 168 65.484 165.314 65.484 162C65.484 158.686 68.171 156 71.484 156C74.798 156 77.484 158.686 77.484 162Z" fill="#ffffff" stroke="#000000" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-line,#000000)"/>
+<path d="M71.484 267L71.484 368" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M80.484 276L62.484 276" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M80.484 282L62.484 282" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M62.484 368L71.484 350L80.484 368M71.484 368L71.484 344" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M62.484 344L80.484 344" fill="none" stroke="#000000" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-line,#000000)"/>
+<path d="M50.484 129L91.859 129C93.516 129 94.859 130.343 94.859 132L94.859 147C94.859 148.657 93.516 150 91.859 150L50.484 150C48.828 150 47.484 148.657 47.484 147L47.484 132C47.484 130.343 48.828 129 50.484 129Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="71.172" y="145" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">places</text>
+<path d="M60.484 307L82.016 307C83.672 307 85.016 308.343 85.016 310L85.016 325C85.016 326.657 83.672 328 82.016 328L60.484 328C58.828 328 57.484 326.657 57.484 325L57.484 310C57.484 308.343 58.828 307 60.484 307Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-label,#ffffff)"/>
+<text x="71.25" y="323" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">has</text>
+<path d="M12 12L130.969 12L130.969 89L12 89Z" fill="#fdf4ff" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff);stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M12 12L130.969 12L130.969 89L12 89Z" fill="#fdf4ff" style="--mermaid:themed;fill:var(--mermaid-node,#fdf4ff)"/>
+<text x="71.484" y="56" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">CUSTOMER</text>
+<path d="M12 12L130.969 12L130.969 89L12 89Z" fill="none" stroke="#e879f9" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#e879f9)"/>
+<path d="M21.484 190L121.484 190L121.484 267L21.484 267Z" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa);stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M21.484 190L121.484 190L121.484 267L21.484 267Z" fill="#f0fdfa" style="--mermaid:themed;fill:var(--mermaid-node,#f0fdfa)"/>
+<text x="71.484" y="234" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">ORDER</text>
+<path d="M21.484 190L121.484 190L121.484 267L21.484 267Z" fill="none" stroke="#2dd4bf" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#2dd4bf)"/>
+<path d="M21.484 368L121.484 368L121.484 445L21.484 445Z" fill="#fff7ed" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed);stroke:var(--mermaid-border,#fb923c)"/>
+<path d="M21.484 368L121.484 368L121.484 445L21.484 445Z" fill="#fff7ed" style="--mermaid:themed;fill:var(--mermaid-node,#fff7ed)"/>
+<text x="71.484" y="412" font-family="Inter, sans-serif" font-size="14" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">LINE</text>
+<path d="M21.484 368L121.484 368L121.484 445L21.484 445Z" fill="none" stroke="#fb923c" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-border,#fb923c)"/>
+</svg>

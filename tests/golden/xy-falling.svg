@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36.456 -79.32 652.956 466.25" width="652.956" height="466.25" role="img" aria-label="XY chart: Rank by year" style="max-width: 100%; height: auto">
+<path d="M-36.456 -79.32L616.5 -79.32L616.5 386.93L-36.456 386.93Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 35.556L600 35.556" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="39.876" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2</text>
+<path d="M0 106.667L600 106.667" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="110.987" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">4</text>
+<path d="M0 177.778L600 177.778" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="182.098" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">6</text>
+<path d="M0 248.889L600 248.889" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="253.209" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">8</text>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="324.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">10</text>
+<path d="M50 320L50 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="50" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2018</text>
+<path d="M150 320L150 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="150" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2019</text>
+<path d="M250 320L250 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="250" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2020</text>
+<path d="M350 320L350 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="350" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2021</text>
+<path d="M450 320L450 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="450" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2022</text>
+<path d="M550 320L550 324" fill="none" stroke="#28253d" stroke-width="1" opacity="0.6" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="550" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2023</text>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M50 284.444L150 213.333L250 248.889L350 106.667L450 71.111L550 0" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M54.5 284.444C54.5 286.93 52.485 288.944 50 288.944C47.515 288.944 45.5 286.93 45.5 284.444C45.5 281.959 47.515 279.944 50 279.944C52.485 279.944 54.5 281.959 54.5 284.444Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M154.5 213.333C154.5 215.819 152.485 217.833 150 217.833C147.515 217.833 145.5 215.819 145.5 213.333C145.5 210.848 147.515 208.833 150 208.833C152.485 208.833 154.5 210.848 154.5 213.333Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M254.5 248.889C254.5 251.374 252.485 253.389 250 253.389C247.515 253.389 245.5 251.374 245.5 248.889C245.5 246.404 247.515 244.389 250 244.389C252.485 244.389 254.5 246.404 254.5 248.889Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M354.5 106.667C354.5 109.152 352.485 111.167 350 111.167C347.515 111.167 345.5 109.152 345.5 106.667C345.5 104.181 347.515 102.167 350 102.167C352.485 102.167 354.5 104.181 354.5 106.667Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M454.5 71.111C454.5 73.596 452.485 75.611 450 75.611C447.515 75.611 445.5 73.596 445.5 71.111C445.5 68.626 447.515 66.611 450 66.611C452.485 66.611 454.5 68.626 454.5 71.111Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M554.5 0C554.5 2.485 552.485 4.5 550 4.5C547.515 4.5 545.5 2.485 545.5 0C545.5 -2.485 547.515 -4.5 550 -4.5C552.485 -4.5 554.5 -2.485 554.5 0Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="-20.456" y="-15.25" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Rank</text>
+<path d="M0 363L22 363" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M15.5 363C15.5 365.485 13.485 367.5 11 367.5C8.515 367.5 6.5 365.485 6.5 363C6.5 360.515 8.515 358.5 11 358.5C13.485 358.5 15.5 360.515 15.5 363Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="28" y="367.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Roc</text>
+<text x="290.022" y="-45.86" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Rank by year</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -17 207.75 91.25" width="207.75" height="91.25" role="img" aria-label="Timeline" style="max-width: 100%; height: auto">
+<path d="M-17 -17L190.75 -17L190.75 74.25L-17 74.25Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 52.25L174 52.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M167 47.25L174 52.25L167 57.25" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M80 34.25L80 52.25" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 0L156 0C158.209 0 160 1.791 160 4L160 30.25C160 32.459 158.209 34.25 156 34.25L4 34.25C1.791 34.25 0 32.459 0 30.25L0 4C0 1.791 1.791 0 4 0Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="80" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Now</text>
+<path d="M85 52.25C85 55.011 82.761 57.25 80 57.25C77.239 57.25 75 55.011 75 52.25C75 49.489 77.239 47.25 80 47.25C82.761 47.25 85 49.489 85 52.25Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+</svg>

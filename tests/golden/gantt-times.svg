@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-123.264 -101.1 740.593 275.6" width="740.593" height="275.6" role="img" aria-label="Gantt chart: Times of one evening" style="max-width: 100%; height: auto">
+<path d="M-123.264 -101.1L617.329 -101.1L617.329 174.5L-123.264 174.5Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 0L0 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="0" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:30</text>
+<text x="0" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:30</text>
+<path d="M71.429 0L71.429 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="71.429" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:35</text>
+<text x="71.429" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:35</text>
+<path d="M142.857 0L142.857 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="142.857" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:40</text>
+<text x="142.857" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:40</text>
+<path d="M214.286 0L214.286 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="214.286" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:45</text>
+<text x="214.286" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:45</text>
+<path d="M285.714 0L285.714 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="285.714" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:50</text>
+<text x="285.714" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:50</text>
+<path d="M357.143 0L357.143 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="357.143" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:55</text>
+<text x="357.143" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">17:55</text>
+<path d="M428.571 0L428.571 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="428.571" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:00</text>
+<text x="428.571" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:00</text>
+<path d="M500 0L500 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="500" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:05</text>
+<text x="500" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:05</text>
+<path d="M571.429 0L571.429 104" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="571.429" y="123" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:10</text>
+<text x="571.429" y="-38" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">18:10</text>
+<path d="M0 104L600 104" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-12" y="17.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Task A</text>
+<path d="M31.571 6L68.429 6C70.085 6 71.429 7.343 71.429 9L71.429 17C71.429 18.657 70.085 20 68.429 20L31.571 20C29.915 20 28.571 18.657 28.571 17L28.571 9C28.571 7.343 29.915 6 31.571 6Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="-12" y="43.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Task B</text>
+<path d="M74.429 32L182.714 32C184.371 32 185.714 33.343 185.714 35L185.714 43C185.714 44.657 184.371 46 182.714 46L74.429 46C72.772 46 71.429 44.657 71.429 43L71.429 35C71.429 33.343 72.772 32 74.429 32Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="-12" y="69.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Initial milestone</text>
+<path d="M285.714 57L293.714 65L285.714 73L277.714 65Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="-12" y="95.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Final milestone</text>
+<path d="M571.429 80L582.429 91L571.429 102L560.429 91Z" fill="#ffffff" stroke="#b24f63" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-series-6,#b24f63)"/>
+<path d="M571.429 83L579.429 91L571.429 99L563.429 91Z" fill="#3f9a6f" style="--mermaid:themed;fill:var(--mermaid-series-4,#3f9a6f)"/>
+<path d="M584.429 91L587.929 95L594.429 87" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M600.429 85L600.429 92.5" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M600.429 94.7L600.429 96.5" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M400 -15.6L400 104" fill="none" stroke="#28253d" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<text x="405" y="-6" font-family="Inter, sans-serif" font-size="12" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Final vert</text>
+<path d="M28.571 -15.6L28.571 104" fill="none" stroke="#b24f63" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-6,#b24f63)"/>
+<text x="33.571" y="-6" font-family="Inter, sans-serif" font-size="12" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">! Close to it</text>
+<path d="M0 -30.6L0 104" fill="none" stroke="#28253d" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<text x="5" y="-21" font-family="Inter, sans-serif" font-size="12" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Initial vert</text>
+<path d="M3 141L19 141C20.657 141 22 142.343 22 144L22 152C22 153.657 20.657 155 19 155L3 155C1.343 155 0 153.657 0 152L0 144C0 142.343 1.343 141 3 141Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="28" y="152.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Task</text>
+<path d="M82.705 141L98.705 141C100.362 141 101.705 142.343 101.705 144L101.705 152C101.705 153.657 100.362 155 98.705 155L82.705 155C81.048 155 79.705 153.657 79.705 152L79.705 144C79.705 142.343 81.048 141 82.705 141Z" fill="#3f9a6f" style="--mermaid:themed;fill:var(--mermaid-series-4,#3f9a6f)"/>
+<path d="M108.705 148L112.205 152L118.705 144" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<text x="125.705" y="152.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Done</text>
+<path d="M183.153 138.5L199.153 138.5C202.191 138.5 204.653 140.962 204.653 144L204.653 152C204.653 155.038 202.191 157.5 199.153 157.5L183.153 157.5C180.115 157.5 177.653 155.038 177.653 152L177.653 144C177.653 140.962 180.115 138.5 183.153 138.5Z" fill="#ffffff" stroke="#b24f63" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff);stroke:var(--mermaid-series-6,#b24f63)"/>
+<path d="M183.153 141L199.153 141C200.81 141 202.153 142.343 202.153 144L202.153 152C202.153 153.657 200.81 155 199.153 155L183.153 155C181.496 155 180.153 153.657 180.153 152L180.153 144C180.153 142.343 181.496 141 183.153 141Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M211.153 142L211.153 149.5" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<path d="M211.153 151.7L211.153 153.5" fill="none" stroke="#28253d" stroke-width="1.8" style="--mermaid:themed;stroke:var(--mermaid-text,#28253d)"/>
+<text x="218.153" y="152.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Critical</text>
+<path d="M296.949 140L304.949 148L296.949 156L288.949 148Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="310.949" y="152.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Milestone</text>
+<text x="247.032" y="-67.64" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Times of one evening</text>
+</svg>

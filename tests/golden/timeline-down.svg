@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-17 -51.46 571 664.21" width="571" height="664.21" role="img" aria-label="Timeline: MermaidChart 2023 Timeline" style="max-width: 100%; height: auto">
+<path d="M-17 -51.46L554 -51.46L554 612.75L-17 612.75Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M174 6L174 596" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M169 589L174 596L179 589" fill="none" stroke="#28253d" stroke-width="1.5" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M4 0L534 0C536.209 0 538 1.791 538 4L538 46.5C538 48.709 536.209 50.5 534 50.5L4 50.5C1.791 50.5 0 48.709 0 46.5L0 4C0 1.791 1.791 0 4 0Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="269" y="21.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2023 Q1</text>
+<text x="269" y="38.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Release Personal Tier</text>
+<path d="M0 47.5L538 47.5L538 50.5L0 50.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M150 81.625L174 81.625" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 64.5L146 64.5C148.209 64.5 150 66.291 150 68.5L150 94.75C150 96.959 148.209 98.75 146 98.75L4 98.75C1.791 98.75 0 96.959 0 94.75L0 68.5C0 66.291 1.791 64.5 4 64.5Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="75" y="86.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bullet 1</text>
+<path d="M179 81.625C179 84.386 176.761 86.625 174 86.625C171.239 86.625 169 84.386 169 81.625C169 78.864 171.239 76.625 174 76.625C176.761 76.625 179 78.864 179 81.625Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 64.5L538 64.5L538 98.75L198 98.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 64.5L202 64.5L202 98.75L198 98.75Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="86.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 1a</text>
+<path d="M198 106.75L538 106.75L538 141L198 141Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 106.75L202 106.75L202 141L198 141Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="128.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 1b</text>
+<path d="M150 172.125L174 172.125" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M4 155L146 155C148.209 155 150 156.791 150 159L150 185.25C150 187.459 148.209 189.25 146 189.25L4 189.25C1.791 189.25 0 187.459 0 185.25L0 159C0 156.791 1.791 155 4 155Z" fill="#ffffff" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-1,#1b8eec)"/>
+<text x="75" y="176.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bullet 2</text>
+<path d="M179 172.125C179 174.886 176.761 177.125 174 177.125C171.239 177.125 169 174.886 169 172.125C169 169.364 171.239 167.125 174 167.125C176.761 167.125 179 169.364 179 172.125Z" fill="#1b8eec" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 155L538 155L538 189.25L198 189.25Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 155L202 155L202 189.25L198 189.25Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="176.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 2a</text>
+<path d="M198 197.25L538 197.25L538 231.5L198 231.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 197.25L202 197.25L202 231.5L198 231.5Z" fill="#1b8eec" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec)"/>
+<text x="211" y="219.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 2b</text>
+<path d="M4 245.5L534 245.5C536.209 245.5 538 247.291 538 249.5L538 292C538 294.209 536.209 296 534 296L4 296C1.791 296 0 294.209 0 292L0 249.5C0 247.291 1.791 245.5 4 245.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<text x="269" y="267.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">2023 Q2</text>
+<text x="269" y="283.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" font-weight="bold" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Release XYZ Tier</text>
+<path d="M0 293L538 293L538 296L0 296Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<path d="M150 327.125L174 327.125" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M4 310L146 310C148.209 310 150 311.791 150 314L150 340.25C150 342.459 148.209 344.25 146 344.25L4 344.25C1.791 344.25 0 342.459 0 340.25L0 314C0 311.791 1.791 310 4 310Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="75" y="331.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bullet 3</text>
+<path d="M179 327.125C179 329.886 176.761 332.125 174 332.125C171.239 332.125 169 329.886 169 327.125C169 324.364 171.239 322.125 174 322.125C176.761 322.125 179 324.364 179 327.125Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 310L538 310L538 360.5L198 360.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 310L202 310L202 360.5L198 360.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="331.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point</text>
+<text x="211" y="348.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">3a</text>
+<path d="M198 368.5L538 368.5L538 402.75L198 402.75Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 368.5L202 368.5L202 402.75L198 402.75Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="390.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 3b</text>
+<path d="M150 442L174 442" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M4 416.75L146 416.75C148.209 416.75 150 418.541 150 420.75L150 463.25C150 465.459 148.209 467.25 146 467.25L4 467.25C1.791 467.25 0 465.459 0 463.25L0 420.75C0 418.541 1.791 416.75 4 416.75Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="75" y="438.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">A period with a long</text>
+<text x="75" y="454.805" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">name and no event</text>
+<path d="M179 442C179 444.761 176.761 447 174 447C171.239 447 169 444.761 169 442C169 439.239 171.239 437 174 437C176.761 437 179 439.239 179 442Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M150 498.375L174 498.375" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M4 481.25L146 481.25C148.209 481.25 150 483.041 150 485.25L150 511.5C150 513.709 148.209 515.5 146 515.5L4 515.5C1.791 515.5 0 513.709 0 511.5L0 485.25C0 483.041 1.791 481.25 4 481.25Z" fill="#ffffff" stroke="#e55616" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-node,#ffffff);stroke:var(--mermaid-series-2,#e55616)"/>
+<text x="75" y="503.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Bullet 4</text>
+<path d="M179 498.375C179 501.136 176.761 503.375 174 503.375C171.239 503.375 169 501.136 169 498.375C169 495.614 171.239 493.375 174 493.375C176.761 493.375 179 495.614 179 498.375Z" fill="#e55616" stroke="#ffffff" stroke-width="2" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M198 481.25L538 481.25L538 515.5L198 515.5Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 481.25L202 481.25L202 515.5L198 515.5Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="503.055" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">sub-point 4a</text>
+<path d="M198 523.5L538 523.5L538 574L198 574Z" fill="#f0f1f6" style="--mermaid:themed;fill:var(--mermaid-group,#f0f1f6)"/>
+<path d="M198 523.5L202 523.5L202 574L198 574Z" fill="#e55616" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616)"/>
+<text x="211" y="545.305" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">a long event that goes on and on, until it needs a</text>
+<text x="211" y="561.555" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">second line of text</text>
+<text x="268.5" y="-18" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">MermaidChart 2023 Timeline</text>
+</svg>

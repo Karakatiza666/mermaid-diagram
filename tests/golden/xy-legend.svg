@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-44.028 -74.07 660.528 461" width="660.528" height="461" role="img" aria-label="XY chart: An Example Chart" style="max-width: 100%; height: auto">
+<path d="M-44.028 -74.07L616.5 -74.07L616.5 386.93L-44.028 386.93Z" fill="#ffffff" style="--mermaid:themed;fill:var(--mermaid-background,#ffffff)"/>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="324.32" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">0</text>
+<path d="M0 239.273L600 239.273" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="243.593" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">50</text>
+<path d="M0 158.547L600 158.547" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="162.867" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">100</text>
+<path d="M0 77.82L600 77.82" fill="none" stroke="#28253d" stroke-width="1" opacity="0.18" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<text x="-8" y="82.14" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="end" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">150</text>
+<text x="50" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">90d</text>
+<text x="150" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">60d</text>
+<text x="250" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">30d</text>
+<text x="350" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">7d</text>
+<text x="450" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">1d</text>
+<text x="550" y="340" font-family="Inter, sans-serif" font-size="12" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Current</text>
+<path d="M0 320L600 320" fill="none" stroke="#28253d" stroke-width="1" style="--mermaid:themed;stroke:var(--mermaid-line,#28253d)"/>
+<path d="M50 242.341L150 252.997L250 246.216L350 202.462L450 210.696L550 223.29" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M54.5 242.341C54.5 244.826 52.485 246.841 50 246.841C47.515 246.841 45.5 244.826 45.5 242.341C45.5 239.856 47.515 237.841 50 237.841C52.485 237.841 54.5 239.856 54.5 242.341Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M154.5 252.997C154.5 255.482 152.485 257.497 150 257.497C147.515 257.497 145.5 255.482 145.5 252.997C145.5 250.512 147.515 248.497 150 248.497C152.485 248.497 154.5 250.512 154.5 252.997Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M254.5 246.216C254.5 248.701 252.485 250.716 250 250.716C247.515 250.716 245.5 248.701 245.5 246.216C245.5 243.731 247.515 241.716 250 241.716C252.485 241.716 254.5 243.731 254.5 246.216Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M354.5 202.462C354.5 204.947 352.485 206.962 350 206.962C347.515 206.962 345.5 204.947 345.5 202.462C345.5 199.977 347.515 197.962 350 197.962C352.485 197.962 354.5 199.977 354.5 202.462Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M454.5 210.696C454.5 213.182 452.485 215.196 450 215.196C447.515 215.196 445.5 213.182 445.5 210.696C445.5 208.211 447.515 206.196 450 206.196C452.485 206.196 454.5 208.211 454.5 210.696Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M554.5 223.29C554.5 225.775 552.485 227.79 550 227.79C547.515 227.79 545.5 225.775 545.5 223.29C545.5 220.804 547.515 218.79 550 218.79C552.485 218.79 554.5 220.804 554.5 223.29Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M50 258.325L150 260.585L250 255.903L350 232.008L450 240.888L550 258.002" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M46 254.325L54 254.325L54 262.325L46 262.325Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M146 256.585L154 256.585L154 264.585L146 264.585Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M246 251.903L254 251.903L254 259.903L246 259.903Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M346 228.008L354 228.008L354 236.008L346 236.008Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M446 236.888L454 236.888L454 244.888L446 244.888Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M546 254.002L554 254.002L554 262.002L546 262.002Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M50 138.85L150 198.426L250 153.703L350 34.228L450 29.062L550 143.37" fill="none" stroke="#8c5cad" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-3,#8c5cad)"/>
+<path d="M50 133.35L55.5 142.85L44.5 142.85Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M150 192.926L155.5 202.426L144.5 202.426Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M250 148.203L255.5 157.703L244.5 157.703Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M350 28.728L355.5 38.228L344.5 38.228Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M450 23.562L455.5 33.062L444.5 33.062Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<path d="M550 137.87L555.5 147.37L544.5 147.37Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="-28.028" y="-10" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">Seconds</text>
+<path d="M0 363L22 363" fill="none" stroke="#1b8eec" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-1,#1b8eec)"/>
+<path d="M15.5 363C15.5 365.485 13.485 367.5 11 367.5C8.515 367.5 6.5 365.485 6.5 363C6.5 360.515 8.515 358.5 11 358.5C13.485 358.5 15.5 360.515 15.5 363Z" fill="#1b8eec" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-1,#1b8eec);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="28" y="367.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">avg</text>
+<path d="M70.581 363L92.581 363" fill="none" stroke="#e55616" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-2,#e55616)"/>
+<path d="M77.581 359L85.581 359L85.581 367L77.581 367Z" fill="#e55616" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-2,#e55616);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="98.581" y="367.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">p50</text>
+<path d="M142.449 363L164.449 363" fill="none" stroke="#8c5cad" stroke-width="2" style="--mermaid:themed;stroke:var(--mermaid-series-3,#8c5cad)"/>
+<path d="M153.449 357.5L158.949 367L147.949 367Z" fill="#8c5cad" stroke="#ffffff" stroke-width="1.5" style="--mermaid:themed;fill:var(--mermaid-series-3,#8c5cad);stroke:var(--mermaid-background,#ffffff)"/>
+<text x="170.449" y="367.68" font-family="Inter, sans-serif" font-size="13" fill="#28253d" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">p95</text>
+<text x="286.236" y="-40.61" font-family="Inter, sans-serif" font-size="18" fill="#28253d" text-anchor="middle" style="--mermaid:themed;fill:var(--mermaid-text,#28253d)">An Example Chart</text>
+</svg>
