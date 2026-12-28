@@ -431,6 +431,7 @@ shown = |format, day, ms| {
 
 expect shown("%a %A %b %B %d %e|%-d|%_m %H %I %p %j %M %S.%L %w %y %Y %Z %% Q%q", "2024-03-05", 54245006)
 	== "Tue Tuesday Mar March 05  5|5| 3 15 03 PM 065 04 05.006 2 24 2024 +0000 % Q1"
+expect [0, 43200000].all(|ms| shown("%I", "2024-01-01", ms) == "12")
 expect shown("%c", "2024-12-25", 0) == "Wed Dec 25 00:00:00 2024"
 expect shown("%x %X", "2024-12-25", 1000) == "12/25/2024 00:00:01"
 

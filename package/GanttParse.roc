@@ -378,14 +378,10 @@ Times : { start : I64, end : I64 }
 ## tasks are gone through until none is waiting.
 resolve : List(Raw), Settings, Calendar -> Try(List(GanttParse.Task), List(Source.Fault))
 resolve = |raw, settings, calendar| {
-	named = raw.map_with_index(|task, i| (task.id, i)).keep_if(|(id, _)| id != "")
-	ids = Dict.from_list(named)
-	if ids.len() < named.len() {
-		twice = raw.map_with_index(|task, i| (task, i)).find_first(|(task, i)| task.id != "" and ids.get(task.id) != Ok(i)).map_ok(|(task, _)| task)
-		match twice {
-			Ok(task) => return Err([Source.fault(task.at, "Two tasks have the id `${task.id}`.")])
-			Err(_) => {}
-		}
+	ids = Dict.from_list(raw.map_with_index(|task, i| (task.id, i)).keep_if(|(id, _)| id != ""))
+	match raw.map_with_index(|task, i| (task, i)).find_first(|(task, i)| task.id != "" and raw.take_first(i).any(|other| other.id == task.id)) {
+		Ok((task, _)) => return Err([Source.fault(task.at, "Two tasks have the id `${task.id}`.")])
+		Err(_) => {}
 	}
 	var $times = List.repeat(Err(Waiting), raw.len())
 	var $faults = []

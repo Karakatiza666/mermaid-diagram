@@ -326,3 +326,23 @@ legend = |canvas, chart, plan| {
 		)
 	}
 }
+
+## The steps of the time axis of a source that is a valid chart.
+step_labels : Str -> List(Str)
+step_labels = |source|
+	match GanttParse.parse(source) {
+		Ok(chart) => ticks(chart, plan_of(chart)).map(|tick| tick.label)
+		Err(_) => ["an error"]
+	}
+
+## Labels that have no room are left out, and those that stay are at equal steps.
+expect {
+	labels = step_labels("gantt\n axisFormat %m-%d\n tickInterval 1day\n A : 2024-01-01, 60d\n")
+	places = labels.map_with_index(|label, i| (label, i)).keep_if(|(label, _)| label != "").map(|(_, i)| i)
+	step = places.get(1) ?? 0
+	step > 1 and places.map_with_index(|at, n| at == n * step).all(|is_equal| is_equal)
+}
+
+## Without `tickInterval`, each step has a label.
+expect !step_labels("gantt\n A : 2024-01-01, 60d\n").any(|label| label == "")
+expect !step_labels("gantt\n A : 2024-01-01, 900y\n").any(|label| label == "")

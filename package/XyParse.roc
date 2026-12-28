@@ -32,6 +32,10 @@ XyParse :: [].{
 	max_points : U64
 	max_points = 1000
 
+	## Each label searches a free place among all others, so many labels take a long time.
+	max_labels : U64
+	max_labels = 200
+
 	parse : Str -> Try(Chart, List(Source.Fault))
 	parse = |source| {
 		all = tokens(source)
@@ -82,12 +86,15 @@ whole_chart_fault = |chart, all| {
 	starts = |word| all.find_first(|t| is_word(t, word)) ?? token(all, 0)
 	at = |t, text| Err({ line: t.line, col: t.col, text })
 	most = chart.plots.fold(0, |acc, p| acc.max(p.points.len()))
+	labeled = chart.plots.fold(0, |acc, p| acc + p.points.count_if(|point| point.label != ""))
 	if chart.plots.is_empty() {
 		at(token(all, 0), "The chart has no data: add a `bar [...]` or a `line [...]`.")
 	} else if chart.plots.len() > XyParse.max_plots {
 		at(token(all, 0), "The chart has ${chart.plots.len().to_str()} series, and at most ${XyParse.max_plots.to_str()} can be told apart.")
 	} else if most > XyParse.max_points {
 		at(token(all, 0), "A series has ${most.to_str()} values. The limit is ${XyParse.max_points.to_str()}.")
+	} else if labeled > XyParse.max_labels {
+		at(token(all, 0), "The chart has ${labeled.to_str()} values with a label. The limit is ${XyParse.max_labels.to_str()}.")
 	} else {
 		match chart.x {
 			Names(names) if most > names.len() => at(starts("x-axis"), "A series has ${most.to_str()} values, but the x-axis has ${names.len().to_str()} names.")

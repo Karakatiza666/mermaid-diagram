@@ -80,9 +80,9 @@ smallest = 1.0e-100
 ## `size` is `digit` times 10 to the power `exponent`; `digit` is 1, 2 or 5.
 Step : { size : F64, digit : I64, exponent : I64 }
 
-## How the labels of an axis are written: in full, with a letter for a power of ten, or as
-## `2e18`.
-Unit : [Full, Power({ exponent : I64, letter : Str }), Scientific]
+## How the labels of an axis are written: in full, in full with commas, with a letter for a
+## power of ten, or as `2e18`.
+Unit : [Full, Grouped, Power({ exponent : I64, letter : Str }), Scientific]
 
 floor : F64 -> I64
 floor = |x| x.floor_to_i64_try() ?? 0
@@ -140,7 +140,8 @@ unit_of = |step, n| {
 		# At most three decimals after the unit.
 		match letters.find_first(|u| top >= u.exponent and step.exponent >= u.exponent - 3) {
 			Ok(found) => Power(found)
-			Err(_) => Full
+			# Without a comma up to 9999, so that years look like years.
+			Err(_) => if (top >= 4) Grouped else Full
 		}
 	}
 }
@@ -151,12 +152,13 @@ label_of = |step, n, unit| {
 	match unit {
 		_ if digits == 0 => "0"
 		Full => decimal(digits, step.exponent)
-		Power({ exponent, letter }) => "${decimal(digits, step.exponent - exponent)}${letter}"
+		Grouped => grouped(decimal(digits, step.exponent))
+		Power({ exponent, letter }) => "${grouped(decimal(digits, step.exponent - exponent))}${letter}"
 		Scientific => scientific(digits, step.exponent)
 	}
 }
 
-## `digits` times 10 to the power `exponent`, in full, with a comma between thousands.
+## `digits` times 10 to the power `exponent`, in full.
 decimal : I64, I64 -> Str
 decimal = |digits, exponent| {
 	sign = if (digits < 0) "-" else ""
@@ -165,9 +167,19 @@ decimal = |digits, exponent| {
 	padded = List.repeat('0', (places + 1) - all.len().min(places + 1)).concat(all)
 	{ before, others } = padded.split_at(padded.len() - places)
 	fraction = without_zeros(others)
-	with_commas = before.fold_with_index([], |acc, b, i| if (i > 0 and (before.len() - i) % 3 == 0) acc.append(',').append(b) else acc.append(b))
 	point = if (fraction.is_empty()) "" else "."
-	"${sign}${Str.from_utf8_lossy(with_commas)}${point}${Str.from_utf8_lossy(fraction)}"
+	"${sign}${Str.from_utf8_lossy(before)}${point}${Str.from_utf8_lossy(fraction)}"
+}
+
+## A decimal number with a comma between thousands.
+grouped : Str -> Str
+grouped = |number| {
+	bytes = number.to_utf8()
+	whole = bytes.keep_while(|b| b != '.')
+	digits = whole.count_if(|b| b != '-')
+	sign = whole.len() - digits
+	with_commas = whole.fold_with_index([], |acc, b, i| if (i > sign and (whole.len() - i) % 3 == 0) acc.append(',').append(b) else acc.append(b))
+	Str.from_utf8_lossy(with_commas.concat(bytes.drop_first(whole.len())))
 }
 
 scientific : I64, I64 -> Str
@@ -197,6 +209,8 @@ expect labels(0, 10) == ["0", "2", "4", "6", "8", "10"]
 expect labels(0, 0.3) == ["0", "0.1", "0.2", "0.3"]
 expect labels(-3.4, 45) == ["-10", "0", "10", "20", "30", "40", "50"]
 expect labels(0, 11000) == ["0", "5,000", "10,000", "15,000"]
+expect labels(-200000, 100) == ["-200,000", "-150,000", "-100,000", "-50,000", "0", "50,000"]
+expect labels(2018, 2023) == ["2018", "2019", "2020", "2021", "2022", "2023"]
 expect labels(0, 4500000) == ["0", "1M", "2M", "3M", "4M", "5M"]
 expect labels(0, 2.0e18) == ["0", "5e17", "1e18", "1.5e18", "2e18"]
 expect labels(0, 3.0e-9) == ["0", "1e-9", "2e-9", "3e-9"]

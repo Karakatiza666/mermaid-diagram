@@ -267,3 +267,6 @@ expect Letters.read("#lt;b#gt;") == Ok("<b>")
 expect Letters.read("a <b>bold</b>") == Err("Not supported: HTML in a label: `<b>`. Only `<br>` is read; write `#lt;` for `<`.")
 expect ["#heart;", "#55296;", "#7;", "#99999999999;"].all(|s| Letters.read(s).is_err())
 expect Letters.read(Str.repeat("x", 501)).is_err()
+
+## An emoji is wider than an ideograph, which is as wide as the text is high.
+expect Letters.width("\u(1F600)", 100) == 125 and Letters.width("\u(6570)", 100) == 100

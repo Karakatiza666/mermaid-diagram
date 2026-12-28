@@ -247,7 +247,10 @@ marks = |canvas, plan, chart| {
 				Line => acc
 			},
 	)
-	ruled = Canvas.line(with_bars, place(plan, 0, zero), place(plan, plan.band, zero), Canvas.outlined(Canvas.line_ink, 1))
+	# Without bars, and with no zero on the axis, the line is where the axis starts.
+	is_zero_inside = plan.values.low <= 0 and plan.values.high >= 0
+	foot = if (plan.bars > 0 or is_zero_inside) zero else 0
+	ruled = Canvas.line(with_bars, place(plan, 0, foot), place(plan, plan.band, foot), Canvas.outlined(Canvas.line_ink, 1))
 	chart.plots.fold_with_index(
 		ruled,
 		|acc, plot, i|
@@ -493,5 +496,37 @@ best_spot = |plan, at, label, taken, soft| {
 			close = [24, 40, 56, 72].map(|out| free(at.y - out)).find_first(usable)
 			close ?? free(top - 6)
 		}
+	}
+}
+
+## The plan of a source that is a valid chart.
+planned : Str, (Plan -> Bool) -> Bool
+planned = |source, holds|
+	match XyParse.parse(source) {
+		Ok(chart) => holds(plan_of(chart))
+		Err(_) => Bool.False
+	}
+
+## Bars start at zero, and lines do not have to.
+expect planned("xychart\n bar [90, 100]", |plan| plan.values.low == 0)
+expect planned("xychart\n line [90, 100]", |plan| plan.values.low == 90)
+
+## A range of the source stays, and it grows to hold a value outside it.
+expect planned("xychart\n y-axis 3 --> 97\n bar [50]", |plan| plan.values.low == 3 and plan.values.high == 97)
+expect planned("xychart\n y-axis 10 --> 20\n line [-5, 32]", |plan| plan.values.low <= -5 and plan.values.high >= 32)
+
+## A range from high to low turns the axis.
+expect planned("xychart\n y-axis 10 --> 0\n line [1]", |plan| out_of(plan, 10) == 0 and out_of(plan, 0) == plan.reach)
+
+## The bars of a slot stand side by side and stay in it.
+expect {
+	source = "xychart\n bar [1, 2]\n line [1, 2]\n bar [1, 2]\n bar [1, 2]"
+	match XyParse.parse(source) {
+		Ok(chart) => {
+			plan = plan_of(chart)
+			(a, b, c) = (bar_place(plan, chart, 0, 1), bar_place(plan, chart, 2, 1), bar_place(plan, chart, 3, 1))
+			a.start >= plan.slot and a.start + a.width < b.start and b.start + b.width < c.start and c.start + c.width <= 2 * plan.slot
+		}
+		Err(_) => Bool.False
 	}
 }
