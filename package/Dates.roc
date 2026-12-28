@@ -56,7 +56,7 @@ Dates :: [].{
 				$out = $out.append(Field(field))
 				$rest = $rest.drop_prefix(field)
 			} else {
-				first = Str.from_utf8_lossy($rest.to_utf8().take_first(1))
+				first = first_character($rest.to_utf8())
 				if is_letter(first) and first != "T" {
 					return Err("Not supported: `${first}` in the `dateFormat` `${format}`.")
 				}
@@ -89,10 +89,11 @@ Dates :: [].{
 		for part in format {
 			match part {
 				Mark(mark) => {
-					if $rest.first().map_ok(|b| [b]) != Ok(mark.to_utf8()) {
+					bytes = mark.to_utf8()
+					if $rest.take_first(bytes.len()) != bytes {
 						return Err(NoDate)
 					}
-					$rest = $rest.drop_first(1)
+					$rest = $rest.drop_first(bytes.len())
 				}
 				Field(name) => {
 					(changed, len) = read_field(name, $rest, $f)?
@@ -174,8 +175,8 @@ Dates :: [].{
 			} else {
 				pad = bytes.get($at + 1) ?? 0
 				size = if ([pad].any(|b| b == '-' or b == '_' or b == '0')) 2 else 1
-				name = Str.from_utf8_lossy(bytes.sublist({ start: $at + 1, len: size }))
-				letter = Str.from_utf8_lossy(bytes.sublist({ start: $at + size, len: 1 }))
+				letter = first_character(bytes.drop_first($at + size))
+				name = if (size == 2) "${Str.from_utf8_lossy([pad])}${letter}" else letter
 				if !"aAbBcdeHIjmMLpSUwWxXyYZq%".contains(letter) or letter == "" {
 					return Err("Not supported: `%${name}` in the `axisFormat` `${format}`.")
 				}
@@ -221,6 +222,13 @@ Dates :: [].{
 			Year => first_of_month(Dates.day_of(time).year.div_floor_by(count) * count * 12)
 		}
 	}
+}
+
+## The first character of UTF-8 text, all of its bytes.
+first_character : List(U8) -> Str
+first_character = |bytes| {
+	others = bytes.drop_first(1).keep_while(|b| b >= 0x80 and b < 0xC0)
+	Str.from_utf8_lossy(bytes.take_first(1 + others.len()))
 }
 
 ## The end of the year 9999, and as far before 1970.
@@ -408,6 +416,9 @@ expect time_of("YYYY-MM-DDTHH:mm:ss.SSSZ", "2024-01-01T01:30:05.250+02:00") == "
 expect time_of("HH:mm", "17:49") == "1970-01-01 17:49:00.000"
 expect [("YYYY-MM-DD", "2023-02-29"), ("YYYY-MM-DD", "2023-13-01"), ("YYYY-MM-DD", "2023-1-01"), ("YYYY-MM-DD", "2023-01-01x"), ("YYYY-MM-DD", ""), ("HH:mm", "24:00"), ("YYYY DDD", "2023 366"), ("x", "999999999999999999999")].all(|(f, t)| time_of(f, t) == "no date")
 expect time_of("MM-DD", "") == "The `dateFormat` `MM-DD` has no year, so its dates would depend on the current date."
+expect time_of("YYYY年MM月", "2024年03月") == "2024-03-01 00:00:00.000"
+expect time_of("YYYY年", "2024x") == "no date"
+expect shown("%Y年", "2024-03-05", 0) == "2024年"
 expect ["YYYY-gg", "", "hh:mm"].all(|f| Dates.input_format(f).is_err())
 
 ## Each day of 800 years has the next number, and the number gives the day.
@@ -438,6 +449,7 @@ expect shown("%x %X", "2024-12-25", 1000) == "12/25/2024 00:00:01"
 ## 2023 starts on a Sunday, 2024 on a Monday.
 expect [("2023-01-01", "01 00"), ("2023-01-02", "01 01"), ("2024-01-01", "00 01"), ("2024-01-07", "01 01"), ("2024-12-31", "52 53")].all(|(day, weeks)| shown("%U %W", day, 0) == weeks)
 expect Dates.output_format("%Y %k") == Err("Not supported: `%k` in the `axisFormat` `%Y %k`.")
+expect Dates.output_format("%é") == Err("Not supported: `%é` in the `axisFormat` `%é`.")
 expect Dates.output_format("%") == Err("Not supported: `%` in the `axisFormat` `%`.")
 
 expect Dates.length("1.5d") == Ok({ amount: 1.5, unit: Day })

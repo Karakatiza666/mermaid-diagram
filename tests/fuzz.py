@@ -112,7 +112,7 @@ def broken(text):
         at = rnd.randrange(len(text) + 1)
         text = rnd.choice([
             lambda: text[:at] + text[at + rnd.randint(1, 9):],
-            lambda: text[:at] + rnd.choice(list('"[]:,;#%<>{}\\\n-') + ["-->", "%%", "after ", "é", "\t", "\r\n", "\x01", "999999999999"]) + text[at:],
+            lambda: text[:at] + rnd.choice(list('"[]:,;#%<>{}\\\n-') + ["-->", "%%", "after ", "é", "数", "\t", "\r\n", "\x01", "999999999999"]) + text[at:],
             lambda: text[:at],
             lambda: text + text[at:],
         ])()
@@ -145,7 +145,11 @@ for i in range(count):
     source = out / f"{i:04}-{kind.__name__}.mmd"
     source.write_text(text if is_valid else broken(text), newline="")
     target = source.with_suffix(".svg")
-    done = subprocess.run([program, source, target], capture_output=True, text=True, timeout=60)
+    try:
+        done = subprocess.run([program, source, target], capture_output=True, text=True, timeout=20)
+    except subprocess.TimeoutExpired:
+        wrong.append(f"{source}: no end after 20 s")
+        continue
     lines = done.stderr.strip().splitlines()
     placed = lines and all(re.match(re.escape(str(source)) + r":\d+:\d+: .", line) for line in lines)
     if done.returncode == 0 and target.exists():
