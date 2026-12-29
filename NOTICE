@@ -4,7 +4,7 @@ Licensed under the Universal Permissive License, Version 1.0 (see LICENSE).
 
 A program built with this package contains the work of others:
 
-  The `mermaid` package of roc-graph-layout, version 0.5.0. Roc downloads it.
+  The `mermaid` package of roc-graph-layout, version 0.6.0. Roc downloads it.
   Copyright (c) 2026 Luke Boswell and subsequent roc-graph-layout authors
   https://github.com/lukewilliamboswell/roc-graph-layout
   Universal Permissive License, Version 1.0 (licenses/roc-graph-layout-UPL.txt)

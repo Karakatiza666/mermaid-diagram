@@ -51,7 +51,8 @@ Dates :: [].{
 		var $rest = format
 		var $out = []
 		while $rest != "" {
-			field = fields.find_first(|f| $rest.starts_with(f)) ?? ""
+			rest = $rest
+			field = fields.find_first(|f| rest.starts_with(f)) ?? ""
 			if field != "" {
 				$out = $out.append(Field(field))
 				$rest = $rest.drop_prefix(field)
@@ -64,16 +65,17 @@ Dates :: [].{
 				$rest = $rest.drop_prefix(first)
 			}
 		}
-		has_one = |names| names.any(|name| $out.contains(Field(name)))
+		parts = $out
+		has_one = |names| names.any(|name| parts.contains(Field(name)))
 		has_year = has_one(["YYYY", "YY", "X", "x"])
-		if $out.is_empty() {
+		if parts.is_empty() {
 			Err("`dateFormat` has no format.")
 		} else if !has_year and has_one(["Q", "MMMM", "MMM", "MM", "M", "Do", "DDDD", "DDD", "DD", "D"]) {
 			Err("The `dateFormat` `${format}` has no year, so its dates would depend on the current date.")
 		} else if has_one(["hh", "h"]) and !has_one(["A", "a"]) {
 			Err("The `dateFormat` `${format}` has a 12-hour time without `a` or `A`.")
 		} else {
-			Ok($out)
+			Ok(parts)
 		}
 	}
 

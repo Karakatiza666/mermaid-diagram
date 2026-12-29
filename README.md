@@ -27,7 +27,7 @@ tln add Karakatiza666/mermaid-diagram
 Or write the header line yourself:
 
 ```roc
-mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.0/4RQWjKSuKd72zm5oDcRgzjdtP1n1aZjM5f6ggGHtQVj9.tar.zst",
+mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.1/6ECd6oDrN6nNiTLEPtS8dDX96FprFeYtpaHZ4MS6M9Qr.tar.zst",
 ```
 
 ## Showcase
@@ -234,7 +234,7 @@ An app with the package draws a chart like this:
 ```roc
 app [main!] {
 	cli: platform "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
-	mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.0/4RQWjKSuKd72zm5oDcRgzjdtP1n1aZjM5f6ggGHtQVj9.tar.zst",
+	mermaid_diagram: "https://github.com/Karakatiza666/mermaid-diagram/releases/download/0.1.1/6ECd6oDrN6nNiTLEPtS8dDX96FprFeYtpaHZ4MS6M9Qr.tar.zst",
 }
 
 import mermaid_diagram.Diagram
@@ -324,7 +324,7 @@ Each section has a color. Without sections, each period has one.
 
 ## Flowcharts and other diagrams
 
-The `mermaid` package of roc-graph-layout, version 0.5.0, reads and places these diagrams.
+The `mermaid` package of roc-graph-layout, version 0.6.0, reads and places these diagrams.
 [Its documentation](https://github.com/lukewilliamboswell/roc-graph-layout) says what it supports.
 This package writes them as a tree with colors that a page can set.
 

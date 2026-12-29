@@ -73,7 +73,8 @@ XyParse :: [].{
 			}
 		}
 		if $faults.is_empty() {
-			whole_chart_fault($chart, all).map_ok(|_| $chart).map_err(|f| [f])
+			chart = $chart
+			whole_chart_fault(chart, all).map_ok(|_| chart).map_err(|f| [f])
 		} else {
 			Err($faults)
 		}
@@ -127,7 +128,8 @@ tokens = |source| {
 	var $line = 1
 	var $line_start = 0
 	while $at < bytes.len() {
-		here = |what| { what, line: $line, col: $at - $line_start + 1 }
+		(line, col) = ($line, $at - $line_start + 1)
+		here = |what| { what, line, col }
 		byte = bytes.get($at) ?? 0
 		if byte == '\n' {
 			$out = $out.append(here(Break))

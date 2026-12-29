@@ -2,7 +2,7 @@
 """Write package/InterWidths.roc: the advance widths of the Inter typeface (OFL-1.1).
 
 Usage: python3 -I scripts/inter-widths.py FontInter.ttf > package/InterWidths.roc
-The font is package-mermaid/FontInter.ttf of lukewilliamboswell/roc-graph-layout at tag 0.5.0.
+The font is package-mermaid/FontInter.ttf of lukewilliamboswell/roc-graph-layout at tag 0.6.0.
 """
 import struct
 import sys
